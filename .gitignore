@@ -1,0 +1,6 @@
+# Each app (frontend/, later backend/) has its own .gitignore too.
+node_modules
+.env
+.env.local
+.DS_Store
+*.log
