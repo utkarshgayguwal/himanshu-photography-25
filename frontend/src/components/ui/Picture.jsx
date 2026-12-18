@@ -15,6 +15,7 @@ export default function Picture({
   className = '',
   imgClassName = '',
   position = 'center',
+  style,
   ...rest
 }) {
   const data = getImage(image)
@@ -29,6 +30,7 @@ export default function Picture({
         backgroundImage: data.blur ? `url(${data.blur})` : undefined,
         backgroundSize: 'cover',
         backgroundPosition: position,
+        ...style,
       }}
       {...rest}
     >

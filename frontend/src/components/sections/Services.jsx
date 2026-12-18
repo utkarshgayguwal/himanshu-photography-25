@@ -2,6 +2,7 @@ import { AnimatePresence, motion, useMotionValue, useReducedMotion, useSpring } 
 import { Plus } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { useContent } from '../../context/ContentProvider'
+import { getImage } from '../../lib/media'
 import Icon from '../ui/Icon'
 import Picture from '../ui/Picture'
 import Reveal from '../ui/Reveal'
@@ -42,9 +43,15 @@ function FlightArt({ className = '' }) {
   )
 }
 
-function ServiceMedia({ service, className, sizes }) {
+function ServiceMedia({ service, className, sizes, style }) {
   if (!service.image) return <FlightArt className={className} />
-  return <Picture image={service.image} alt="" fill sizes={sizes} className={className} />
+  return <Picture image={service.image} alt="" fill sizes={sizes} className={className} style={style} />
+}
+
+/** Width / height of a service's photo, so the open row can show it uncropped on larger screens. */
+const ratioOf = (service) => {
+  const img = getImage(service.image)
+  return img ? `${img.width} / ${img.height}` : '3 / 4'
 }
 
 function useFinePointer() {
@@ -133,7 +140,12 @@ export default function Services() {
                     >
                       <div className="grid gap-6 pb-8 sm:grid-cols-[minmax(0,15rem)_1fr] sm:gap-8 lg:grid-cols-[3rem_minmax(0,1.1fr)_minmax(0,1fr)_auto] lg:pb-10">
                         <div className="hidden lg:block" />
-                        <ServiceMedia service={service} sizes="(min-width: 640px) 15rem, 90vw" className="aspect-[4/3] w-full sm:aspect-[3/4] lg:max-w-[15rem]" />
+                        <ServiceMedia
+                          service={service}
+                          sizes="(min-width: 640px) 15rem, 90vw"
+                          className="aspect-[4/3] w-full sm:aspect-(--ratio) lg:max-w-[15rem]"
+                          style={{ '--ratio': ratioOf(service) }}
+                        />
                         <div className="space-y-4">
                           <p className="text-[1.08rem] lg:hidden">{service.summary}</p>
                           <ul className="flex flex-wrap gap-2">
@@ -159,8 +171,8 @@ export default function Services() {
       {fine && (
         <motion.div
           aria-hidden="true"
-          className="pointer-events-none fixed top-0 left-0 z-30 -mt-[10rem] ml-10 h-[20rem] w-[15rem]"
-          style={{ x, y }}
+          className="pointer-events-none fixed top-0 left-0 z-30 ml-10 w-[15rem] -translate-y-1/2"
+          style={{ x, y, aspectRatio: active ? ratioOf(active) : '3 / 4' }}
           initial={false}
           animate={{ opacity: active && !open ? 1 : 0, scale: active && !open ? 1 : 0.85, rotate: active && !open ? -3 : 0 }}
           transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
