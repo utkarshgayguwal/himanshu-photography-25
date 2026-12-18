@@ -226,6 +226,17 @@
       "category": "bridal",
       "name": "bridal-08"
     },
+    "drone/drone": {
+      "category": "drone",
+      "name": "drone",
+      "width": 600,
+      "height": 600,
+      "widths": [
+        480,
+        600
+      ],
+      "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAABwAgCdASoQABAAA4BaJbACdEf/gfL/1tOH8PAgAMtDDHKrpWP9HMveYT2MPOe34CG6dFx+AUNtxVOffneC/355vouftt0nrtZwCw2YUi3gDRO2/28bR3AFEEMb9cNY2IfREkGeOv1Xe1v0+jcnDLwAAAA="
+    },
     "haldi-mehendi/haldi-mehendi-01": {
       "width": 1703,
       "height": 2560,

@@ -19,8 +19,8 @@ export const categoryLabels = {
   'baby-family': 'Baby & Family',
 }
 
-/** Folders used elsewhere on the site (e.g. the founder photo) that should not appear in the portfolio. */
-export const hiddenCategories = ['about']
+/** Folders used elsewhere on the site (founder photo, service photos) that should not appear in the portfolio. */
+export const hiddenCategories = ['about', 'drone']
 
 /** How many photos per category go into the "favourite frames" strip when none are marked featured. */
 export const featuredPerCategory = 2

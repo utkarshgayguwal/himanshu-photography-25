@@ -43,7 +43,7 @@ export const services = [
     ],
     note: 'Flying depends on the venue, the weather and local permissions. We check these before the day.',
     icon: 'Plane',
-    image: null,
+    image: 'drone/drone',
     visible: true,
     isNew: true,
   },
@@ -90,7 +90,7 @@ export const services = [
     includes: ['Private studio session', 'Couple portraits'],
     icon: 'Camera',
     image: 'pre-wedding/pre-wedding-06',
-    visible: false,
+    visible: true,
   },
   {
     id: 'albums',
