@@ -79,7 +79,7 @@ export default function Contact() {
   ]
 
   return (
-    <section id="contact" aria-labelledby="contact-title" className="section-y relative overflow-hidden bg-ink">
+    <section id="contact" data-hide-floating aria-labelledby="contact-title" className="section-y relative overflow-hidden bg-ink">
       <div aria-hidden="true" className="pointer-events-none absolute -bottom-1/3 -left-1/4 h-[60%] w-[60%] rounded-full bg-sindoor/12 blur-[140px]" />
       <div className="container-x relative">
         <SplitWords id="contact-title" text={copy.heading} className="display-xl max-w-[9ch] text-bone" />

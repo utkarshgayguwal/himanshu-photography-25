@@ -17,7 +17,7 @@ export default function Footer() {
   }
 
   return (
-    <footer className="border-t border-bone/10 bg-ink pt-16 pb-[max(2rem,env(safe-area-inset-bottom))] sm:pt-20">
+    <footer data-hide-floating className="border-t border-bone/10 bg-ink pt-16 pb-[max(2rem,env(safe-area-inset-bottom))] sm:pt-20">
       <div className="container-x grid gap-12 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
         <div className="flex flex-col gap-5">
           <Logo className="text-bone" />

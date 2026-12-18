@@ -1,15 +1,34 @@
 import { AnimatePresence, motion, useMotionValueEvent, useScroll } from 'motion/react'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { useContent } from '../../context/ContentProvider'
 import { whatsappUrl } from '../../lib/contact'
 import WhatsAppIcon from '../ui/WhatsAppIcon'
 
-/** Round WhatsApp button that appears once the visitor scrolls past the opening. */
+/**
+ * Round WhatsApp button that appears once the visitor scrolls past the opening.
+ * It steps aside while any element marked data-hide-floating is on screen (the contact form, the footer),
+ * so it never covers their own buttons and links.
+ */
 export default function FloatingWhatsApp() {
   const { contact } = useContent('business')
   const { scrollY } = useScroll()
-  const [show, setShow] = useState(false)
-  useMotionValueEvent(scrollY, 'change', (y) => setShow(y > window.innerHeight * 0.8))
+  const [pastHero, setPastHero] = useState(false)
+  const [covered, setCovered] = useState(false)
+  useMotionValueEvent(scrollY, 'change', (y) => setPastHero(y > window.innerHeight * 0.8))
+
+  useEffect(() => {
+    const targets = document.querySelectorAll('[data-hide-floating]')
+    if (!targets.length) return
+    const visible = new Set()
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => (e.isIntersecting ? visible.add(e.target) : visible.delete(e.target)))
+      setCovered(visible.size > 0)
+    })
+    targets.forEach((t) => io.observe(t))
+    return () => io.disconnect()
+  }, [])
+
+  const show = pastHero && !covered
 
   return (
     <AnimatePresence>
