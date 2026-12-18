@@ -5,7 +5,7 @@ export default function Logo({ className = '' }) {
       <span className="text-[1.45rem] font-[680] tracking-[-0.035em] sm:text-[1.6rem]">
         Himanshu<span className="text-sindoor">.</span>
       </span>
-      <span className="mt-1 text-[0.7rem] font-[500] tracking-[0.02em] text-current/65">Photography 25</span>
+      <span className="mt-1 text-[0.8rem] font-[500] tracking-[0.01em] text-current/80">Photography 25</span>
     </span>
   )
 }
