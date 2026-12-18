@@ -1,0 +1,14 @@
+node_modules
+dist
+.env
+.env.local
+.env.*.local
+.vercel
+.DS_Store
+*.log
+
+# Raw camera files stay on your machine. Optimized copies live in public/media.
+/images
+/reels
+/.taste-skill
+/.media-backup
