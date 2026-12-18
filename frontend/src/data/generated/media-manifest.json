@@ -1,0 +1,667 @@
+{
+  "images": {
+    "about/about-01": {
+      "width": 2560,
+      "height": 2560,
+      "widths": [
+        480,
+        960,
+        1600,
+        2000
+      ],
+      "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABQAgCdASoQABAAA4BaJagCdAEQFIiqqzwmhAAA/uiK1bvi3ObqC4pR+yfKmW4+WogwucT3fWWRQNFKJ1m6terd8F+qrq4T+oiXALW7vAV3c7j3xjc5sz9Jd9cOonFk/U78blgAbLTMqW4fbnRTS+QJm7H02AAA",
+      "category": "about",
+      "name": "about-01"
+    },
+    "about/about-02": {
+      "width": 958,
+      "height": 1197,
+      "widths": [
+        480,
+        958
+      ],
+      "blur": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAAAQBACdASoQABQAPu1iqU2ppaOiMAgBMB2JZgCsACF5ytz12M93TVNwAAD7GnkIlqqJjMXZc20eEEnyXR5LiUopglpfJ5ppEBIlZD7GJ/jiOacRPhW37vDv/OwL12xf988t9fM2zcq7FNfc8vE7P2K7z9qJkPtWdbeKZRsaWOegx8yha+MsptlwIjY8fpHFTo25G0X89LSl20wAAAA=",
+      "category": "about",
+      "name": "about-02"
+    },
+    "about/about-03": {
+      "width": 1705,
+      "height": 2560,
+      "widths": [
+        480,
+        960,
+        1600,
+        1705
+      ],
+      "blur": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JagCdAB6JUmNrlNSMnVazjAD+3/Tmp0lXYo0P3jVHLRpypGVoOH251v47Dnn1pkOn9BcKCNqYbW0xNAZ2HLO1aQKqe7DaEBXNuKxNwbMAObHjOBuwvsLBAqRzkJum4l+7PzMc9/uco3kkFDZKXlNH5SqoElxo4VF5y/twAAA=",
+      "category": "about",
+      "name": "about-03"
+    },
+    "baby-family/baby-family-01": {
+      "width": 1025,
+      "height": 1534,
+      "widths": [
+        480,
+        960,
+        1025
+      ],
+      "blur": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAADQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdMoR3A8AVwIteP3sIpVqc3pz3AAD89V3TS8S1sBzOvYuDdTZLko2mBmIvThdb27z+zJeyhd8SPsSwwebvt60y0ybf+Opb6+yheCKvCfoGCqY5khmaOzn/8QidvT/0cRGu+BC/oVagmMb+5A8bNprE40T773jZn/oOFL9noB/A+UTdd4tUYPbfB9wC13h9xzr1Zt7MJ6zC6wMEs5bwFvmxMAIBhnDoYKlfNV7F3X8IFQUBtgAA",
+      "category": "baby-family",
+      "name": "baby-family-01"
+    },
+    "baby-family/baby-family-02": {
+      "width": 940,
+      "height": 1672,
+      "widths": [
+        480,
+        940
+      ],
+      "blur": "data:image/webp;base64,UklGRuIAAABXRUJQVlA4INYAAACwBACdASoQABwAPu1iqU2ppaOiMAgBMB2JbACdL1yagJogMn6DQhoO/W/hGCAAAP7gQpAUJ6MFc1bTJwGBeRPW+Waxh7h/9BK7yCnIMPSQzYIlk/m4wWXGl6+32/+IeZy0bVXznn2ivG/1l9w0uz6pRdyDCUwXrQfTjzAuAaDRmn2e+EqVRASzmWQ77sBQRKJFdP7HfaXupBfGaS6EZXxjY1KH7pag7S8D3Na1E6mM09OHE08r+9+/frIi9TZWRO1sUQBOtZ3vqH7OBt47W8ocagZnAAAA",
+      "category": "baby-family",
+      "name": "baby-family-02"
+    },
+    "baby-family/baby-family-03": {
+      "width": 1536,
+      "height": 1024,
+      "widths": [
+        480,
+        960,
+        1536
+      ],
+      "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAQAgCdASoQAAsAA4BaJbACdAYsjgF9RRIAAPuW5a7uipR7HtOhKtylccz14/I7ZI/QDK7ZqdcJeITZvuYvYJZAtUnWFNv7HqsZCoUH1FOYoN8R0F3XQBqmbeoycGfdHHnkwH4s00UOfkgZgPFH84oXWukvEHAA",
+      "category": "baby-family",
+      "name": "baby-family-03"
+    },
+    "baby-family/baby-family-04": {
+      "width": 1703,
+      "height": 2560,
+      "widths": [
+        480,
+        960,
+        1600,
+        1703
+      ],
+      "blur": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZQC+SYyKk/bXusgzeQ079xAA/VGNjQ3JQD12Y2CBn9JsBG7ngxMbuZ1NajznJxAydkc0aSDUGtN2zvHRl9DIJjJlHNKoTgH1oSHBuqXnQ4812XqL1+MNOOz2Vqt2LeNM39pZpnh8rZBNtub6Tvpi9k7i7o8/lMzM2PPI+3XpodpLzaptVXcKd/ObXDOwUAA=",
+      "category": "baby-family",
+      "name": "baby-family-04"
+    },
+    "baby-family/baby-family-05": {
+      "width": 2560,
+      "height": 1703,
+      "widths": [
+        480,
+        960,
+        1600,
+        2000
+      ],
+      "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAsAA4BaJZACdAD1knZuSANIAP7qScme1ug7YyffxHpAD5NSt+OOkpdlSAHyBh6QJffBqq1I1aWEbObdF3ymPtR6o9pZoOTZuk5/QAA=",
+      "category": "baby-family",
+      "name": "baby-family-05"
+    },
+    "baby-family/baby-family-06": {
+      "width": 1707,
+      "height": 2560,
+      "widths": [
+        480,
+        960,
+        1600,
+        1707
+      ],
+      "blur": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdMoR3ACxVqON/ZoAJygWxAAD+y9BC05b5dUMP8esGIZ9zhZlMSPmdDTbGf3h4iz8uZQBV/fUq8ExTKHNY7kMzkYbDlvbMQJA+fKPI4K0KML5/S85oPPbpDBdFo4VhHUfgGiZ7DaRCYN5BZNoJisswxm0TtwgRaRej1GZbFl1EtN3T8h5DdvLrwS+3lOKlM/HHLpZThPH0/GgHI7pfIGgAAA==",
+      "category": "baby-family",
+      "name": "baby-family-06"
+    },
+    "baby-family/baby-family-07": {
+      "width": 2560,
+      "height": 1705,
+      "widths": [
+        480,
+        960,
+        1600,
+        2000
+      ],
+      "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoQAAsAA4BaJbACdADpuUEzZOwAAP73INAFiup9bhSo5wzy96bSee7ZEP169JWpN8bZeAnDA+OtsQyZ7RGkyyo+6s+YgpleawCGLIm0sMkYfZcI8rAAAA==",
+      "category": "baby-family",
+      "name": "baby-family-07"
+    },
+    "bridal/bridal-01": {
+      "width": 2048,
+      "height": 2560,
+      "widths": [
+        480,
+        960,
+        1600,
+        2000
+      ],
+      "blur": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAQBACdASoQABQAPu1iqU2ppaOiMAgBMB2JbACdACM5YJL73nzXszMsAAD+7V91xD6Fqtnp/DFVwLhfN0axxzH2kPvDxyQZBTq9lUYipbj3mhvYOulyENL41CRUBy1SAOjmvgQVr88RaQRWS7z/WLXyv9hc2XUVgso4XGj+WMhJ2CvAAAA=",
+      "category": "bridal",
+      "name": "bridal-01"
+    },
+    "bridal/bridal-02": {
+      "width": 1024,
+      "height": 1535,
+      "widths": [
+        480,
+        960,
+        1024
+      ],
+      "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAACQAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JaACw7Bp3u3j+htgAAP7wzQ2upJsrkPjeex05ey6pcUIwfslz51josn4mD9MVhF0VWfkNatI0+1H//+Bh9lu3yOIvo+PFfn5/6QA2lQZtzu8kfIGpwcgYnxnDQLZFV0SHuhLJAAA=",
+      "category": "bridal",
+      "name": "bridal-02"
+    },
+    "bridal/bridal-03": {
+      "width": 1703,
+      "height": 2560,
+      "widths": [
+        480,
+        960,
+        1600,
+        1703
+      ],
+      "blur": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdMoR4GCWibRsdiDJ5RinAAP7uoY4JRGfWukDsyQS1noM1m+13sQuGYDkeBVKszXwpbJUSgVvdRFWlnjJYp/Pzj6vIykV2NYNakyQxMKb47KdmC2RqW+CnmFORof2R0AZFPuSbzfa/e5Ir9QAA",
+      "category": "bridal",
+      "name": "bridal-03"
+    },
+    "bridal/bridal-04": {
+      "width": 1024,
+      "height": 1535,
+      "widths": [
+        480,
+        960,
+        1024
+      ],
+      "blur": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdMoR3ACUaFdhhpIeeGKgAAP7w33uPs/htxe8DidolvujVzErKgcQsypPxu+ZSMVYej4onwNgn6tSoSUUs9kBE7etUmzPrUVypLDQAKAY7nKYlL622NRCr/5L+D2u+AAAA",
+      "category": "bridal",
+      "name": "bridal-04"
+    },
+    "bridal/bridal-05": {
+      "width": 1703,
+      "height": 2560,
+      "widths": [
+        480,
+        960,
+        1600,
+        1703
+      ],
+      "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACwAwCdASoQABgAPu1iqU2ppaQiMAgBMB2JQBbZBDvx0Ea3tceggAD+9Bt53Bh0V5s8Hv36zSqtDuSMtdZJ8zXEuumwAA==",
+      "category": "bridal",
+      "name": "bridal-05"
+    },
+    "bridal/bridal-06": {
+      "width": 1703,
+      "height": 2560,
+      "widths": [
+        480,
+        960,
+        1600,
+        1703
+      ],
+      "blur": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAADwAwCdASoQABgAPu1iqk2ppaQiMAgBMB2JQBdgBDwADjez6vq+VDMAAP70G4tXkyx7H9yk5PzTBJ722i73W9Ok3lCvLyh0fi4p4J5EvLNFZA5QzJlFcFaebLAS0oUQUzj2NJMlgfBa68RQNisiQ6qR6r6iEOiBppKchn5ldOJS5iTIt2AAAA==",
+      "category": "bridal",
+      "name": "bridal-06"
+    },
+    "bridal/bridal-07": {
+      "width": 1707,
+      "height": 2560,
+      "widths": [
+        480,
+        960,
+        1600,
+        1707
+      ],
+      "blur": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAADQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdMoRwA8AB4qcaK/zkrgG30ppP0AD+8wgHeCDzuNBYGc1zLvwik92cXoRo+0ctBm3zqAb3JpbB1R2ksWDcybjIeSuAKNj50gqub7vW5IalVqbFn28d4Ml9OnPOhz+ZVipFkv7RvHrfKIFgEj3sZ1llBEs6v1uijnfWVKYDlZ0znA8Tu7jL2Q7RIbAtAAA=",
+      "category": "bridal",
+      "name": "bridal-07"
+    },
+    "bridal/bridal-08": {
+      "width": 1707,
+      "height": 2560,
+      "widths": [
+        480,
+        960,
+        1600,
+        1707
+      ],
+      "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADQAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JaACsABtr7K00LJ5m8AAA/sBjPlbX7HcdO4vUFw3ofdg5O+ivXVni6eB6Djz+UYeCr/DgRmrmnovdElUNtmlMD/30l9yyLnb88G4RskgQAA==",
+      "category": "bridal",
+      "name": "bridal-08"
+    },
+    "haldi-mehendi/haldi-mehendi-01": {
+      "width": 1703,
+      "height": 2560,
+      "widths": [
+        480,
+        960,
+        1600,
+        1703
+      ],
+      "blur": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBfnZYJzUVevPg7G/JqcFqAA/G4pPuhXVBJMENEitZsPD8CUidKIOU5MQ4wRmVJt6k3bkHWpIr1dbR6BhB3J+iiCq4kT52BHx3sSzX205ynXCvJ22XEHKn3Nhv/R6ZGRa6reiwcNfZeFGbTVf1xxYzof5sPdiEIxOib7WgVkgIjkelVUAAAA",
+      "category": "haldi-mehendi",
+      "name": "haldi-mehendi-01"
+    },
+    "haldi-mehendi/haldi-mehendi-02": {
+      "width": 1705,
+      "height": 2560,
+      "widths": [
+        480,
+        960,
+        1600,
+        1705
+      ],
+      "blur": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAQBACdASoQABgAPu1orU6ppiSiMAgBMB2JbACsACHftusumuIxuPfUAAD+9Bt5q63n4g479X3hfvCVb/gN0Sj7efVXsCO6rWf49ZO2I5yBX+/2xg5kKH5ZkdGhmf5F5dYL8sgyoyVnTdE7NTQSabufTPpiefGvUCvK3sXNMRhy/GwGcAA=",
+      "category": "haldi-mehendi",
+      "name": "haldi-mehendi-02"
+    },
+    "haldi-mehendi/haldi-mehendi-03": {
+      "width": 1699,
+      "height": 2560,
+      "widths": [
+        480,
+        960,
+        1600,
+        1699
+      ],
+      "blur": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZACdAYzQ1Yi/LNlL1VrrkJuNAAD8d2rrdJ1EA6F7OmM8s0fCD/dm6+p1uUQx+Ke2mjaiKxoHtL1s6qDT3yZEnIutHeu+VJ6ASDofNQNYjUQLMMDGSxY3PavCgIUSS3HXtZzzvhjjyjaNtNsisQMvqtyk0YNqjPqe9jqcmUj081udbUKSrbBcAiB2riETadon2ZswQQAAAA==",
+      "category": "haldi-mehendi",
+      "name": "haldi-mehendi-03"
+    },
+    "haldi-mehendi/haldi-mehendi-04": {
+      "width": 1596,
+      "height": 2128,
+      "widths": [
+        480,
+        960,
+        1596
+      ],
+      "blur": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAAAQBACdASoQABUAPu1iqU2ppaOiMAgBMB2JZgCdABonBjibN51RSg+UoAD2j4CNEEhQLn9wzdZQNY1RL2il9/6vDBcmWeCGThiZINtRCVGDbGPJfE1kju/vmegLrkHXEwU2MSKjFLPguD4uXIL9sbKWmsIsfXVU8Y/zBdheIgT0X5bA0ypGbIflpsof4GjcIbVvR3BM5JhHkiy6vYAAAA==",
+      "category": "haldi-mehendi",
+      "name": "haldi-mehendi-04"
+    },
+    "haldi-mehendi/haldi-mehendi-05": {
+      "width": 1703,
+      "height": 2560,
+      "widths": [
+        480,
+        960,
+        1600,
+        1703
+      ],
+      "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdMoR3ACaM9LEB/GstPkFdQmqpAAD+sr0axVJZRQjkLnUFEGTd0PePXuf5xons9d6gdn+wkkN8a70uOz7fONa7y4AjO2BQQ/ao6N2ywrryjKl8egBXlRsINwei345ldLblgcVl+wyynQBDVigAAAA=",
+      "category": "haldi-mehendi",
+      "name": "haldi-mehendi-05"
+    },
+    "haldi-mehendi/haldi-mehendi-06": {
+      "width": 1703,
+      "height": 2560,
+      "widths": [
+        480,
+        960,
+        1600,
+        1703
+      ],
+      "blur": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYgCdMoMlj0lQ0yX1QG1qpooKgAD+iedu2ttlDMxcq9DJBjS1CPdZTz8gWR+25SPrUdQnz+kkhzetFpAdxDmedoAf88DAmYcE6Fnt1vnShniSTQiU4keRvnsw96gJPfVdoSB0D93zoXx+geJrj6uMtYGUiuzdi/DC6gqHr04bxFm2h5YAodt5aoSsfhcIjgbtzA2pwAA=",
+      "category": "haldi-mehendi",
+      "name": "haldi-mehendi-06"
+    },
+    "portraits/portraits-01": {
+      "width": 1080,
+      "height": 1920,
+      "widths": [
+        480,
+        960,
+        1080
+      ],
+      "blur": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAACwBACdASoQABwAPu1iqU2ppaOiMAgBMB2JagCdMoR3AdDRF9T2s1ZWZQ6rOgQgAPdG1AWN07SaeZQbRruz9ThhlZfOXM6eeNDl/OM6pZm5OkafRloZ5Nk4ZNZTh9VVGRXMUFA+5yj32/yeXFXaSeusdIbCYyRT8ti6or1RffRFi8rdPV8hDvGtlrEtGe/TfA/P5jN59weY+WWiJH8dyBccQXPJaFjdM1L1qyHFnuXDrFBuSYoCNlR9m0imAA==",
+      "category": "portraits",
+      "name": "portraits-01"
+    },
+    "portraits/portraits-02": {
+      "width": 1080,
+      "height": 1920,
+      "widths": [
+        480,
+        960,
+        1080
+      ],
+      "blur": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAADwBACdASoQABwAPu1iqU2ppaOiMAgBMB2JbAC7L1yVfOtVWWvr0Ab8zsRF/BxNKIAA/v4vqJbjv3/X2y7SUlfeK/+apqOZbvW15ZmNUITdI9xytH9ieqxR2mK882Tl3ULFLx99x+Cw/454+Hq/9GhQ3jvpcH535QU1r40IW/7WMXd2hyJmpUorvhD0olkATlIMjH9Ti+V6hq3V9atFP5KYpPzflCvOQDr5CNndIyVMFTsm3/QPj4kI1T60uhtphOLprxCIOkxWVVPecUHiAAAA",
+      "category": "portraits",
+      "name": "portraits-02"
+    },
+    "portraits/portraits-03": {
+      "width": 1703,
+      "height": 2560,
+      "widths": [
+        480,
+        960,
+        1600,
+        1703
+      ],
+      "blur": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAACQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYgC7MoADQyoAz7nt8I9vPivpwgAA/umscGqOTgypFrNCYbVyaLSR0huTqWz5UfCqdzu7I9iskxQDot0i6d4COSIlOW+MmJPl3lVPf4eNydtDCCqmcjvusoVuBhYibnvMsTje+8qD6gDhX8m+hw7Hl/IAAA==",
+      "category": "portraits",
+      "name": "portraits-03"
+    },
+    "portraits/portraits-04": {
+      "width": 1707,
+      "height": 2560,
+      "widths": [
+        480,
+        960,
+        1600,
+        1707
+      ],
+      "blur": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAAAwBACdASoQABgAPu1iqU2ppaQiMAgBMB2JbACdH8ACq0m28E4vJrrd6gAA/tasUlo0dkNiFyatJHWBbt9Wrq5IDICKqvoyxw5PJ2tbFlYeKuuBZDhptMNNJFUStgWCQ6nSuHgkwy9pV3eEWdg3yO1l2sD+PobUxXA2rpMBd0raQnV7QkX1fWa2egbcr10MRrEcOIYVv5FUrPEiRBECFg98cFHThd2AAAA=",
+      "category": "portraits",
+      "name": "portraits-04"
+    },
+    "portraits/portraits-05": {
+      "width": 1707,
+      "height": 2560,
+      "widths": [
+        480,
+        960,
+        1600,
+        1707
+      ],
+      "blur": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAAAwBACdASoQABgAPu1yrU+pp6QiMAgBMB2JZAC7AYx2ZL4mpN33dDTY3OAA/vDfoeOhXsX5FNJJMyJa5PkFUjGRyrgx0yAIAWvVMqrBW34sRTo4kmaucearhPlzEcTdeOS4I3tlRn8uBDxB1zvFMzKsWicmwZQ+QngLkQ9ic8AcegBijSR4rtNJQfe2TNvQK73uksk93u8N+XBf14AxQAAA",
+      "category": "portraits",
+      "name": "portraits-05"
+    },
+    "portraits/portraits-06": {
+      "width": 1703,
+      "height": 2560,
+      "widths": [
+        480,
+        960,
+        1600,
+        1703
+      ],
+      "blur": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbAC7MoADEsGIdYFP7Pxkn6AA/qEj1aefYzYQvX7C/bgkGfSm9Q0FBBtEz87koKaeQdO/0DOSa6/KwyFyqwi6hIDR2J0vfP2/JUgYEvgcJkE915RSQdB7y5m/MkqoJPNpg3l9KyXdRg2m/YkVBLjzxG+sc5XGpvqBxezL7U3AAA==",
+      "category": "portraits",
+      "name": "portraits-06"
+    },
+    "portraits/portraits-07": {
+      "width": 1703,
+      "height": 2560,
+      "widths": [
+        480,
+        960,
+        1600,
+        1703
+      ],
+      "blur": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JagCdMoR4GB3AarIdp5uE6gAA/Y8G/VnIETmdTq488RqwDj2xepdK25poDt51dq/qNMcpLNsuI3I/w3SydBoum8lDumUfZ93YyHEkap4M5d45L5coxxo8vZP8iF+WQXOg/6al5X8W2p4sdXmyQnVR9/CVAajV+6aeN8bDp8txcpuAAAA=",
+      "category": "portraits",
+      "name": "portraits-07"
+    },
+    "pre-wedding/pre-wedding-01": {
+      "width": 1708,
+      "height": 2560,
+      "widths": [
+        480,
+        960,
+        1600,
+        1708
+      ],
+      "blur": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZACdABtLCQ0K+5jmNa2IgAD5zW2aLk1sbbC/NvIFWDcewBavRB3ZnthQcq/K9OwmHcd9h9ic9av4ZxAGO7+MWguWZwZlSWBJUqxC/JVypLemj5zuXOQF6ISN7SySXVCBj1t5rnAmKXt7+ZP7UcGvXBZl2By9kEcfYAAA",
+      "category": "pre-wedding",
+      "name": "pre-wedding-01"
+    },
+    "pre-wedding/pre-wedding-02": {
+      "width": 1707,
+      "height": 2560,
+      "widths": [
+        480,
+        960,
+        1600,
+        1707
+      ],
+      "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAABQBACdASoQABgAPu1mq04ppaQiMAgBMB2JZQCw7Glu4UxVSJoAP62FgN+AAM3gai3/ojEZROySMSe2rVKbPy9lvR13ubG7/1vnQlyuBigoTuDXlDGkJUL/GsjDu4DhTigy8gkXSUByfry7HefZjdE3USTfJ0h37nhoiLOKp8PiUgAA",
+      "category": "pre-wedding",
+      "name": "pre-wedding-02"
+    },
+    "pre-wedding/pre-wedding-03": {
+      "width": 1366,
+      "height": 2048,
+      "widths": [
+        480,
+        960,
+        1366
+      ],
+      "blur": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBdmUABRO/OAaSF/Wt3VNQAA/uy9kMiRqQt2/lVu0IQ8sXYfVQcCWTXse2ZOyl6Yo49qJQieaXXTjNvImgTKqmO040mdjc1k6WAjvEna35HEND2wEMyUJTMRZrt0d9JMu3MluWAAAA==",
+      "category": "pre-wedding",
+      "name": "pre-wedding-03"
+    },
+    "pre-wedding/pre-wedding-04": {
+      "width": 2560,
+      "height": 1707,
+      "widths": [
+        480,
+        960,
+        1600,
+        2000
+      ],
+      "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAsAA4BaJQBOgBjs/FbBe0IgAP7qS3B2WM0VrEydIItPqPIEhHjw0g7zcEug2K+rccgzZ6uThbXQc7l4No7mfdak04ThBTYZeaOgAAA=",
+      "category": "pre-wedding",
+      "name": "pre-wedding-04"
+    },
+    "pre-wedding/pre-wedding-05": {
+      "width": 1080,
+      "height": 1920,
+      "widths": [
+        480,
+        960,
+        1080
+      ],
+      "blur": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAADwBACdASoQABwAPu1iqU2ppaOiMAgBMB2JQBdgO4FwMJqOOGIOeMT5gkkyr1PXakAA/euusOT3h5eIEIR5xs7eL055Q0/I+UyTOPgcMjVO2u3I+o0j7l4n1p4/o6IHWka4DX8hWRPw+qC3PQ5KyO3CABjjtGS1It1SJ5DJjI4yWTbGN61QW/gXPIFjzdbjUzR4dGQF5o57BZfH5bcoGNOnq3weA1yw309QnppgpIswAA==",
+      "category": "pre-wedding",
+      "name": "pre-wedding-05"
+    },
+    "pre-wedding/pre-wedding-06": {
+      "width": 1705,
+      "height": 2560,
+      "widths": [
+        480,
+        960,
+        1600,
+        1705
+      ],
+      "blur": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdAYww33knFTd/FAPa9RxwAAD+6NIdoB7A1lYArmR0vNMNnl2XuHeyAEsH7aDb5Farfy3VhqVgKbvk6degBubYVg/UaWyYdlCSZt9m28MVb8fDKRWTns1bvxF/0E5QG8/T5tzOMslkvOaHC3k+/jUWB3wMFrwLNrwJ8pEX9AjglW/exhfBlVzhhbXBPrTxhSAA",
+      "category": "pre-wedding",
+      "name": "pre-wedding-06"
+    },
+    "pre-wedding/pre-wedding-07": {
+      "width": 2048,
+      "height": 1366,
+      "widths": [
+        480,
+        960,
+        1600,
+        2000
+      ],
+      "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAwAgCdASoQAAsAA4BaJZgCdAEPEDuScrINAAD+4AnFgwG2or4acb4ukfD4/qmC6+MmD4dPzvie9hbYmpdtGnuK0ki6YyiwAAA=",
+      "category": "pre-wedding",
+      "name": "pre-wedding-07"
+    },
+    "pre-wedding/pre-wedding-08": {
+      "width": 1703,
+      "height": 2560,
+      "widths": [
+        480,
+        960,
+        1600,
+        1703
+      ],
+      "blur": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAADwAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JQBYdsYYcrv8vRjJ62j6gAP4fVBHv2fO7C3efJTQSIZ+6O+Yb0kK6wtAIprsLFHRVUu3ju+EIcTDrP6xzHrxa4fqciZ1rC0FODWy3CWw2ocQ9jFq/CUXsqtRlOB7YjWK9PDeXuKo5Gj1hL4kNN6wGXhuXUDe4JfnM/xdC9CsrJPamgAA=",
+      "category": "pre-wedding",
+      "name": "pre-wedding-08"
+    },
+    "pre-wedding/pre-wedding-09": {
+      "width": 1080,
+      "height": 1920,
+      "widths": [
+        480,
+        960,
+        1080
+      ],
+      "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADwAwCdASoQABwAPu1Ct1apoqakGAEwHYlpAAPktln1Wv3HsUQA+UIAAP71Z5x1tZuEQFUIe4ZggdxTtuelDglM2xgt2e1Sw0m5mT1NW2/mKuiPHjVB0xTGsFkBM8YKZTP7iuSZi+LOhDNBjugWregr5IHcAAAA",
+      "category": "pre-wedding",
+      "name": "pre-wedding-09"
+    },
+    "pre-wedding/pre-wedding-10": {
+      "width": 1705,
+      "height": 2560,
+      "widths": [
+        480,
+        960,
+        1600,
+        1705
+      ],
+      "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JaACdMoAC7uiZRqph5Db0mlpIAP7pWvk2/3w8WECdMWJjoZ6eHJbcAS6l6YaqlDbcujziRIGN6deHGaAnFAZGgdoMHIn5ZnIHlbR09Lx9sJg+Niuzkn788T8Xs+fbj7fCG0ktC3HNhYSrf3VR0Rxp51jPJdNypQAAAA==",
+      "category": "pre-wedding",
+      "name": "pre-wedding-10"
+    },
+    "wedding/wedding-01": {
+      "width": 1080,
+      "height": 1920,
+      "widths": [
+        480,
+        960,
+        1080
+      ],
+      "blur": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAACQBACdASoQABwAPu1iqU2ppaOiMAgBMB2JbACo9YxitfLkhwPtyYWF4elWYAAA/tcZ16usJHR0/ZO8RU71HIRla+BSBSyVJSxDvQ6DW+ymoigrMgE2J3cpRTXe0KWgRQjyTEhcEstqfthYfUzaq2U7wo6UQRokjBSc+lG/OvmL1BX0LtUL4uraPxg07rhKUBBSZZtcE/Y5T76law/pH3P9jvYQQu8/YClOtc1Q7BMn6/h/EZke9j/2gAA=",
+      "category": "wedding",
+      "name": "wedding-01"
+    },
+    "wedding/wedding-02": {
+      "category": "wedding",
+      "name": "wedding-02",
+      "width": 1920,
+      "height": 1080,
+      "widths": [
+        480,
+        960,
+        1600,
+        1920
+      ],
+      "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoQAAkAA4BaJZQCdADNExWUv/IAAP7W0/F0FqhlTLba3ObGtQ4TCqr+MYxBV/+zugavJmNK95rh5fQdRKuFY8afqF43a6pBrF342NOHednm5qsl94AAAA=="
+    },
+    "wedding/wedding-03": {
+      "width": 2108,
+      "height": 2560,
+      "widths": [
+        480,
+        960,
+        1600,
+        2000
+      ],
+      "blur": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAACwBACdASoQABMAPu1iqU2ppaOiMAgBMB2JbACdMoRwAdC5BwJN/uoVtLcypKWAAP7ScY7VJxR32rirx28sCJXc6+a5TfyAhYFSS0DKiYMPTV53X6Rn+2oy5XnJT7TGnK+qUD1kOpt6LtRWDF4zP/GsvCSQtbSesmBhnUGkzkbdFqBVcASLY+mrGtgAAA==",
+      "category": "wedding",
+      "name": "wedding-03"
+    },
+    "wedding/wedding-04": {
+      "width": 2560,
+      "height": 1707,
+      "widths": [
+        480,
+        960,
+        1600,
+        2000
+      ],
+      "blur": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAABQAgCdASoQAAsAA4BaJbACdAdwLfwdzrCuyAAA/tbTYDaSfneg0YM0VG0Au4vN6sGig25BBqekhdBJLd7D+2MnzTfRhNXPZI7OeoNXuGv4Nodg4VvcLdjwLpEu+hckgGvIAyCOW22AfM9NZAAAAA==",
+      "category": "wedding",
+      "name": "wedding-04"
+    },
+    "wedding/wedding-05": {
+      "width": 1600,
+      "height": 2560,
+      "widths": [
+        480,
+        960,
+        1600
+      ],
+      "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAABQBACdASoQABoAPu1kqU2ppaQiMAgBMB2JYwCdABuoN+qAgGfTGRPVcNcAAPlWFPUZHIiUl54nBugUn23oLYJBgkDC2910Fz+5b2XwVxKKH14h9+GMZQ4YmqX0hBu3yjVS+rRY6De7xXkkVsPgh+rouWCo531xut2kW+SbKXf14AAA",
+      "category": "wedding",
+      "name": "wedding-05"
+    },
+    "wedding/wedding-06": {
+      "width": 1707,
+      "height": 2560,
+      "widths": [
+        480,
+        960,
+        1600,
+        1707
+      ],
+      "blur": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZwAFEz7w0ITIkUyGy2jQ0pW0AAD2pX4vZ/FKlf8wmpSodd2Cpe1DGTdW1uLjvT5QN0mC+iOPMgFLsQFh7/Om1pRqYIPhlQw8rCGCMY/pf0AJ6+d5ykdSaR6/ttsYgOuJr49uKpUQ3mJr3/MuN/jMc7lNbhV+5PzS/VZVNk49GmMAAAA=",
+      "category": "wedding",
+      "name": "wedding-06"
+    },
+    "wedding/wedding-07": {
+      "width": 1703,
+      "height": 2560,
+      "widths": [
+        480,
+        960,
+        1600,
+        1703
+      ],
+      "blur": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBZwMYJUl/Pj6bg87K9PPp8AAP7QTzxL4vsT+xd50df8S2u5U4b8CXctZHyIHw2NTdUp5OqTkaLkjqpc0OuGdkLf2eSQUvmtqKAoCngzuze1oMz08tLXQ/vYq8/ot9bGvU8/AWk7+edCj6wegBzS+UCkcdZ5/TwgKUK43cA8yfDHUC6H+w3UJLGSItjSsqvhocmz1dLdOyKX9/B/SlhXx64AAA==",
+      "category": "wedding",
+      "name": "wedding-07"
+    },
+    "wedding/wedding-08": {
+      "width": 1705,
+      "height": 2560,
+      "widths": [
+        480,
+        960,
+        1600,
+        1705
+      ],
+      "blur": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAABQBACdASoQABgAPu1iqU2ppaQiMAgBMB2JQBOgMYnbzq/g8rcT/txKWIcAAOJztz3luD6YQw4CowtU/vAzEITjTqL3IH4X0TAvViU1C4m9r1QrV45QFvEfwUu/BEqPEy1yt7Z1jWoxTCDIpDlsB6044mUB1KTz4VJ/5SHEcRFtSXmOTZiO+/dEkrCP7+AlvvGO/g1hd/jEjx3LoAA=",
+      "category": "wedding",
+      "name": "wedding-08"
+    }
+  },
+  "reels": {
+    "video-19854": {
+      "name": "video-19854",
+      "width": 720,
+      "height": 1280,
+      "orientation": "portrait",
+      "duration": 77,
+      "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABQBACdASoQABwAPu1iqk2ppaQiMAgBMB2JZACdMoACrcpV6KjkrOliuMUgANnLYFvvp+khPMipKy9jZa/XA98wF24kEn3S8Dmgn7RrxQdjK11rchLaF+bUlQHpI258aPNFVGJ5I1KrFpKm7JNAVq+jyCE2AAAA"
+    },
+    "video-85386": {
+      "name": "video-85386",
+      "width": 720,
+      "height": 1280,
+      "orientation": "portrait",
+      "duration": 19,
+      "blur": "data:image/webp;base64,UklGRgIBAABXRUJQVlA4IPYAAACwBACdASoQABwAPu1iqU2ppaQiMAgBMB2JbACdLwAXQrn4IgZJPeK/J/nzSloAAP3irYc1dL2iH8gu9slQ9wWLgBcErbXlCp3QzF+6qaiJKjV+cRcbTOUqaJUA1C5MDBBfrb2l4xUUa3Vy9OwsSbEMIZSQBCU+CZlePaxPgAIFTv+d0TiKbXoZvpx7P3vdZhMycVD8VpM1/PfcSdI3+YVkzFVzb/Xu7ozQz2Wt/fyXrbTZMvpnNPGZl5GjthRio3RMI9YaFZ9DCS6trQU1DWFtIKtffzbYs+tgQ837Zp/w9pZQJ5ovx/HAzPpWcedz2g0UB/AAAAA="
+    },
+    "video-91448": {
+      "name": "video-91448",
+      "width": 720,
+      "height": 1280,
+      "orientation": "portrait",
+      "duration": 32,
+      "blur": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAADwAwCdASoQABwAPu1iqU2ppaOiMAgBMB2JaACdABewIIdzoNHQ5I7wAP66e1M7JqQ7ylR9lJTYiXZdw2LdRG+iL+ULtwBsDIm7BnFC91rD4b1xd3sFwNFw16MDbMm7ds+DubJXhDf/Ow68577LT7cntORoE8m8hFWW5rCOTPYDyMMKd7+HTH1v16BiwlwM66QIk5JBTHCkAAAA"
+    },
+    "video-95963": {
+      "name": "video-95963",
+      "width": 720,
+      "height": 1280,
+      "orientation": "portrait",
+      "duration": 98,
+      "blur": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAABwBACdASoQABwAPu1iqU2ppaOiMAgBMB2JbACdMoRwABTsxvISP62U9bdIAAD788HIECXXQRolZOUyjDayB7XA2+asianEdkJyBnSJOveMFnZOUdGsN9ckIBNdbxNnWyGwaJbXu8tuDJ7lhkrRcbApIivW2Pw3w8IryBLvtFrGZk6IDwTvvgnauqwtBcGC9nyIYjTul3sB7fkazh2J0QZx1aAwAA=="
+    },
+    "video-97895": {
+      "name": "video-97895",
+      "width": 720,
+      "height": 1280,
+      "orientation": "portrait",
+      "duration": 110,
+      "blur": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAABQBACdASoQABwAPu1iqU2ppaOiMAgBMB2JYwCdBGAC4IkPYb8BNtjzIgwAAP3h8AP2Dxel+0IkkkMN2nf9H4yMPKf+K4yV7j1Meiv9zTpCU2ce58UNVTQQGETBjG3CFnQ82qVHCZdm3XPmiN5r5HRwpB681zB91B8o6p0JoAw5z30qWNxwM4XX1eKT6ANuhhhpPUpq+YfGlI8AP7ekR62dTB1vY/eIXVs/L0uYScXbmlPT8VzrHlW+aqEW4wUAAAA="
+    }
+  }
+}
