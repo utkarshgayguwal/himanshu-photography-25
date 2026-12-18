@@ -36,8 +36,6 @@ Tick items with `[x]` as they're done. Paths are relative to the project root.
 
 ## Launch
 
-- [ ] Push to GitHub: `git push -u origin main`
-- [ ] Import the repo in Vercel and set **Root Directory** to `frontend`.
 - [ ] Connect a domain, then add the canonical link in `frontend/index.html` (comment marks the spot).
 - [ ] Put the new website link on the Google Business Profile (replacing the Grexa site) and in the Instagram bio.
 - [ ] Test the contact form on a real phone: it should open WhatsApp with the message filled in.
