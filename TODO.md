@@ -36,8 +36,11 @@ Tick items with `[x]` as they're done. Paths are relative to the project root.
 
 ## Launch
 
-- [ ] Connect a domain, then add the canonical link in `frontend/index.html` (comment marks the spot).
-- [ ] Put the new website link on the Google Business Profile (replacing the Grexa site) and in the Instagram bio.
+- [ ] Buy a domain (e.g. from GoDaddy, Hostinger or Namecheap).
+- [ ] Connect the domain in Vercel (Project → Settings → Domains), then add the canonical link in
+  `frontend/index.html` (comment marks the spot).
+- [ ] Replace the Grexa website link on the Google Business Profile with this site, and add it to the Instagram bio.
+  The `*.vercel.app` address works until the domain is ready; switch to the domain once it's live.
 - [ ] Test the contact form on a real phone: it should open WhatsApp with the message filled in.
 - [ ] Check the link preview by sending the site link on WhatsApp (uses `frontend/public/og-image.jpg`).
 
