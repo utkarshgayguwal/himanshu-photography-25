@@ -90,7 +90,7 @@ export const services = [
     includes: ['Private studio session', 'Couple portraits'],
     icon: 'Camera',
     image: 'pre-wedding/pre-wedding-06',
-    visible: true,
+    visible: false,
   },
   {
     id: 'albums',
