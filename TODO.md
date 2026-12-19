@@ -52,6 +52,12 @@ Tick items with `[x]` as they're done. Paths are relative to the project root.
   Keep Familjen Grotesk everywhere else. Self-host the font like `frontend/src/styles/font.css`
   and add a fallback (`Georgia, serif`). Note: neither font covers Devanagari.
   Comparison image: `~/Downloads/himanshu-site-comparison/font-comparison.jpg`
+- [ ] Test the hero name with all three fonts on the real site (phone, tablet, laptop) and pick one:
+  - [x] Cormorant Garamond (current)
+  - [ ] Italiana
+  - [ ] Playfair Display
+  To swap: `npm i @fontsource/<font-name>` in `frontend/`, then change the `@import` and `--font-display`
+  lines in `frontend/src/styles/index.css`. Check the name isn't clipped and still fits on a 320px phone.
 
 ## Backend (later)
 
