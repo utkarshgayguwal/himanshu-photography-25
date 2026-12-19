@@ -1,6 +1,6 @@
-import { AnimatePresence, motion, useMotionValue, useReducedMotion, useSpring } from 'motion/react'
+import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
 import { Plus } from 'lucide-react'
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import { useContent } from '../../context/ContentProvider'
 import { getImage } from '../../lib/media'
 import Icon from '../ui/Icon'
@@ -54,42 +54,17 @@ const ratioOf = (service) => {
   return img ? `${img.width} / ${img.height}` : '3 / 4'
 }
 
-function useFinePointer() {
-  const [fine, setFine] = useState(false)
-  useEffect(() => {
-    const mq = window.matchMedia('(hover: hover) and (pointer: fine) and (min-width: 1024px)')
-    setFine(mq.matches)
-    const on = () => setFine(mq.matches)
-    mq.addEventListener('change', on)
-    return () => mq.removeEventListener('change', on)
-  }, [])
-  return fine
-}
-
 export default function Services() {
   const services = useContent('services').filter((s) => s.visible !== false)
   const copy = useContent('sections').services
   const reduce = useReducedMotion()
-  const fine = useFinePointer()
-  const [hovered, setHovered] = useState(null)
   const [open, setOpen] = useState(null)
-
-  // Cursor-following preview (laptops and desktops only)
-  const mx = useMotionValue(0)
-  const my = useMotionValue(0)
-  const x = useSpring(mx, { stiffness: 260, damping: 30, mass: 0.6 })
-  const y = useSpring(my, { stiffness: 260, damping: 30, mass: 0.6 })
-  const active = services.find((s) => s.id === hovered)
 
   return (
     <section
       id="services"
       aria-labelledby="services-title"
       className="section-y relative bg-paper text-ink"
-      onPointerMove={(e) => {
-        mx.set(e.clientX)
-        my.set(e.clientY)
-      }}
     >
       <div className="container-x">
         <div className="grid gap-6 lg:grid-cols-[1fr_minmax(0,28rem)] lg:items-end">
@@ -99,7 +74,7 @@ export default function Services() {
           </Reveal>
         </div>
 
-        <ul className="mt-12 border-t border-ink/15 sm:mt-16" onPointerLeave={() => setHovered(null)}>
+        <ul className="mt-12 border-t border-ink/15 sm:mt-16">
           {services.map((service, i) => {
             const expanded = open === service.id
             return (
@@ -110,7 +85,6 @@ export default function Services() {
                   aria-expanded={expanded}
                   aria-controls={`service-${service.id}`}
                   onClick={() => setOpen(expanded ? null : service.id)}
-                  onPointerEnter={() => fine && setHovered(service.id)}
                 >
                   <Icon name={service.icon} className="size-6 text-sindoor sm:size-7" />
                   <span className="flex min-w-0 flex-wrap items-baseline gap-x-3 break-words text-[clamp(1.4rem,3.2vw,2.9rem)] font-[440] leading-[1.05] tracking-[-0.03em] transition-transform duration-500 ease-[cubic-bezier(.16,1,.3,1)] lg:group-hover:translate-x-3">
@@ -167,32 +141,6 @@ export default function Services() {
         </ul>
       </div>
 
-      {/* Floating preview that follows the cursor */}
-      {fine && (
-        <motion.div
-          aria-hidden="true"
-          className="pointer-events-none fixed top-0 left-0 z-30 ml-10 w-[15rem] -translate-y-1/2"
-          style={{ x, y, aspectRatio: active ? ratioOf(active) : '3 / 4' }}
-          initial={false}
-          animate={{ opacity: active && !open ? 1 : 0, scale: active && !open ? 1 : 0.85, rotate: active && !open ? -3 : 0 }}
-          transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
-        >
-          <AnimatePresence mode="popLayout">
-            {active && (
-              <motion.div
-                key={active.id}
-                className="absolute inset-0 overflow-hidden shadow-[0_30px_60px_-20px_rgb(15_11_10/0.55)]"
-                initial={{ clipPath: 'inset(100% 0 0 0)' }}
-                animate={{ clipPath: 'inset(0% 0 0 0)' }}
-                exit={{ opacity: 0 }}
-                transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
-              >
-                <ServiceMedia service={active} sizes="15rem" className="h-full w-full" />
-              </motion.div>
-            )}
-          </AnimatePresence>
-        </motion.div>
-      )}
     </section>
   )
 }
