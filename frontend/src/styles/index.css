@@ -1,9 +1,12 @@
 @import 'tailwindcss';
 @import './font.css';
+/* Serif for the hero name only, to match the titles on his Instagram. Bundled with the site; Georgia if it fails. */
+@import '@fontsource/cormorant-garamond/latin-500.css';
 
 /* Colours are taken from the bridal studio work: deep shadow, warm skin light, sindoor red, zari gold. */
 @theme {
   --font-sans: 'Familjen Grotesk', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
 
   --color-ink: #0f0b0a;
   --color-ink-2: #19120f;

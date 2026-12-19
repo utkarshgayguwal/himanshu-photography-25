@@ -71,11 +71,11 @@ export default function Hero() {
         <h1 className="relative leading-none md:col-span-full lg:col-span-1 lg:row-span-1 lg:self-end">
           <span className="sr-only">{business.name}: {business.tagline}</span>
           <motion.span style={{ y: textY }} className="block lg:hidden">
-            <span className="block text-[clamp(3.4rem,19vw,10rem)] font-[440] tracking-[-0.055em] leading-[0.82] text-bone">
+            <span className="block font-display text-[clamp(3.8rem,21vw,11rem)] font-medium tracking-[-0.02em] leading-[0.85] text-bone">
               <Name text={business.shortName} reduce={reduce} />
             </span>
           </motion.span>
-          <span className="hidden text-[clamp(4.5rem,min(9vw,12.5svh),11rem)] font-[430] leading-[0.8] tracking-[-0.05em] text-bone lg:block">
+          <span className="hidden font-display text-[clamp(4.8rem,min(9.6vw,13.5svh),12rem)] font-medium leading-[0.8] tracking-[-0.015em] text-bone lg:block">
             <Name text={business.shortName} vertical reduce={reduce} />
           </span>
         </h1>
