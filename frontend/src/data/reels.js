@@ -16,9 +16,9 @@ import manifest from './generated/media-manifest.json'
 export const reelDetails = {
   'video-85386': { title: 'Haldi celebration', category: 'Reel', order: 1 },
   'video-91448': { title: 'First birthday shoot', category: 'Reel', order: 2 },
-  'video-19854': { title: 'Pre-wedding by the lake', category: 'Pre-wedding film', order: 3 },
-  'video-97895': { title: 'Pre-wedding at the temple ruins', category: 'Pre-wedding film', order: 4 },
-  'video-95963': { title: 'Night procession', category: 'Event film', order: 5 },
+  'video-62068': { title: 'Saree portrait shoot', category: 'Reel', order: 3 },
+  'video-93792': { title: 'Lehenga shoot at the pavilion', category: 'Reel', order: 4 },
+  'video-91800': { title: 'Engagement ceremony', category: 'Event film', order: 5 },
 }
 
 export function buildReels(media = manifest) {

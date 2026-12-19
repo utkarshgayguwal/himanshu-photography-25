@@ -634,13 +634,13 @@
     }
   },
   "reels": {
-    "video-19854": {
-      "name": "video-19854",
+    "video-62068": {
+      "name": "video-62068",
       "width": 720,
       "height": 1280,
       "orientation": "portrait",
-      "duration": 77,
-      "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABQBACdASoQABwAPu1iqk2ppaQiMAgBMB2JZACdMoACrcpV6KjkrOliuMUgANnLYFvvp+khPMipKy9jZa/XA98wF24kEn3S8Dmgn7RrxQdjK11rchLaF+bUlQHpI258aPNFVGJ5I1KrFpKm7JNAVq+jyCE2AAAA"
+      "duration": 55,
+      "blur": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAACQBACdASoQABwAPu1iqU2ppaOiMAgBMB2JbACdMoRwAClXlbkKVp9AK3nfI0AA4ll03rmLx90voSGP29dVWtpriDVYtE46N3SEzbbaRURj/y4ICd9gYwj02Guqzqx6XXA/QHz3g8yMHxWYQ7sKPQeW1mDkoKPVTigy6fekasgYPf71jiT2T/cBYx6Pc5CS3Gvlq4sOHhTXVhEpnOekMpGHZzI/UtxM21dkBHjSTfAlYb/JLHS/HfTvAilviRAAAAA="
     },
     "video-85386": {
       "name": "video-85386",
@@ -658,21 +658,21 @@
       "duration": 32,
       "blur": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAADwAwCdASoQABwAPu1iqU2ppaOiMAgBMB2JaACdABewIIdzoNHQ5I7wAP66e1M7JqQ7ylR9lJTYiXZdw2LdRG+iL+ULtwBsDIm7BnFC91rD4b1xd3sFwNFw16MDbMm7ds+DubJXhDf/Ow68577LT7cntORoE8m8hFWW5rCOTPYDyMMKd7+HTH1v16BiwlwM66QIk5JBTHCkAAAA"
     },
-    "video-95963": {
-      "name": "video-95963",
+    "video-91800": {
+      "name": "video-91800",
       "width": 720,
       "height": 1280,
       "orientation": "portrait",
-      "duration": 98,
-      "blur": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAABwBACdASoQABwAPu1iqU2ppaOiMAgBMB2JbACdMoRwABTsxvISP62U9bdIAAD788HIECXXQRolZOUyjDayB7XA2+asianEdkJyBnSJOveMFnZOUdGsN9ckIBNdbxNnWyGwaJbXu8tuDJ7lhkrRcbApIivW2Pw3w8IryBLvtFrGZk6IDwTvvgnauqwtBcGC9nyIYjTul3sB7fkazh2J0QZx1aAwAA=="
+      "duration": 40,
+      "blur": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAADQBACdASoQABwAPu1iqU2ppaOiMAgBMB2JbACdMoBOAbUY4t2j2/FBa78TxhqeYAD+HUUA7uxsD6cUZqycV4dfoJ9VP1A49dbSaWLaXqiE4GRfX5qrlGMrLxr0kr1F1YpJJXmrEgavrhKTnzenoFNvzadFq5XFd7an+3ybtskryHKh8YmE6TbOm6YfZzbqj44UZSyqts1tU37CMo5kvBd/8r2IjbIsfEK0YS0tHsaBYEvg0oDJog03zSZzT0GUJSMMhnpLwp2PvD6ftL6glgAA"
     },
-    "video-97895": {
-      "name": "video-97895",
+    "video-93792": {
+      "name": "video-93792",
       "width": 720,
       "height": 1280,
       "orientation": "portrait",
-      "duration": 110,
-      "blur": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAABQBACdASoQABwAPu1iqU2ppaOiMAgBMB2JYwCdBGAC4IkPYb8BNtjzIgwAAP3h8AP2Dxel+0IkkkMN2nf9H4yMPKf+K4yV7j1Meiv9zTpCU2ce58UNVTQQGETBjG3CFnQ82qVHCZdm3XPmiN5r5HRwpB681zB91B8o6p0JoAw5z30qWNxwM4XX1eKT6ANuhhhpPUpq+YfGlI8AP7ekR62dTB1vY/eIXVs/L0uYScXbmlPT8VzrHlW+aqEW4wUAAAA="
+      "duration": 28,
+      "blur": "data:image/webp;base64,UklGRgABAABXRUJQVlA4IPQAAABwBQCdASoQABwAPu1iqU2ppaOiMAgBMB2JbACdL1BZrm4IvIVw1Qca0a+VyUHvq89Bq30AAP0nF4nynYsE3ynT6jK6dwoMBMbZmKt9aauL0YrCfcLrd71vv1DzWgF5GrKsv0j51Vjd07CgSY0+pklyKiXXa9eA7lz9gylRaj6t9OvMMnli20umF0efSoLjy4Nhhx0nsBUYDJpma4QihV48uFrcRLaQXLgharO1ns0CXs+1l6gJoVTXFfNFlK7Y7n4ohXaavC8cxEwty1If91vT9aUtkDHTn5/8+w/8/8/1mJi9ugSVdNSdq7/f3zUo1D3LIAAA"
     }
   }
 }
