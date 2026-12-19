@@ -18,8 +18,8 @@ export default function Footer() {
 
   return (
     <footer data-hide-floating className="border-t border-bone/10 bg-ink pt-16 pb-[max(2rem,env(safe-area-inset-bottom))] sm:pt-20">
-      <div className="container-x grid gap-12 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
-        <div className="flex flex-col gap-5">
+      <div className="container-x grid grid-cols-2 gap-x-6 gap-y-10 sm:gap-12 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
+        <div className="col-span-2 flex flex-col gap-5 sm:col-span-1">
           <Logo className="text-bone" />
           <p className="max-w-[32ch] text-bone-2">{business.intro}</p>
           <div className="flex gap-2">
@@ -45,7 +45,7 @@ export default function Footer() {
           </ul>
         </nav>
 
-        <div>
+        <div className="order-last col-span-2 sm:order-none sm:col-span-1">
           <p className="mb-4 text-mute">Contact</p>
           <ul className="flex flex-col gap-2.5 text-bone">
             <li>
