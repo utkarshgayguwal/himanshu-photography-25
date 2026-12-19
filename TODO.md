@@ -45,6 +45,14 @@ Tick items with `[x]` as they're done. Paths are relative to the project root.
 - [ ] Test the contact form on a real phone: it should open WhatsApp with the message filled in.
 - [ ] Check the link preview by sending the site link on WhatsApp (uses `frontend/public/og-image.jpg`).
 
+## Design ideas (after launch)
+
+- [ ] Try a serif for the hero name only, to match the thin serif titles on his Instagram.
+  Candidates: Cormorant Garamond (weight 500–600) or Italiana (fine at that size, too thin for small text).
+  Keep Familjen Grotesk everywhere else. Self-host the font like `frontend/src/styles/font.css`
+  and add a fallback (`Georgia, serif`). Note: neither font covers Devanagari.
+  Comparison image: `~/Downloads/himanshu-site-comparison/font-comparison.jpg`
+
 ## Backend (later)
 
 - [ ] Create `backend/` beside `frontend/` with its own `package.json`.
