@@ -41,7 +41,7 @@ export const photoDetails = {
   'wedding/wedding-05': { alt: 'Newly married couple walking hand in hand beside a white building' },
   'wedding/wedding-06': { alt: 'Groom walking in through cold fireworks at his wedding entry', featured: true },
   'wedding/wedding-07': { alt: 'Bride and groom walking together under the trees, wearing garlands' },
-  'wedding/wedding-08': { alt: 'Bride and groom smiling close together, wearing rose garlands', featured: true },
+  'wedding/wedding-08': { alt: 'Bride and groom smiling close together, wearing rose garlands', featured: 1 },
 
   'pre-wedding/pre-wedding-01': { alt: 'Couple embracing inside a carved heritage stone arch', featured: true },
   'pre-wedding/pre-wedding-02': { alt: 'Couple leaning on a motorbike beside a misty lake' },
