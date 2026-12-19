@@ -15,7 +15,7 @@ export const business = {
     phoneDisplay: '+91 90961 37494',
     whatsapp: '919096137494', // country code + number, no "+" or spaces
     email: 'utkarshgayguwal@gmail.com',
-    hours: 'Open 24 hours, every day',
+    hours: 'Available 24/7 for calls, WhatsApp and bookings',
   },
 
   address: {

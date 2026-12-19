@@ -75,7 +75,7 @@ export default function Contact() {
     { icon: Mail, label: 'Email', value: contact.email, href: mailUrl(contact.email, 'Shoot enquiry') },
     { icon: InstagramIcon, label: 'Instagram', value: links.instagramHandle, href: links.instagram, external: true },
     { icon: MapPin, label: 'Studio', value: `${address.line1}, ${address.line2}, ${address.district} ${address.pin}`, href: links.googleMaps, external: true },
-    { icon: Clock, label: 'Hours', value: contact.hours },
+    { icon: Clock, label: 'Availability', value: contact.hours },
   ]
 
   return (
