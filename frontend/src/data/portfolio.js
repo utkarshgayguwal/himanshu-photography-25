@@ -28,12 +28,13 @@ export const featuredPerCategory = 2
 /**
  * Optional details per photo, keyed by "<folder>/<file name without extension>".
  * alt: what the photo shows (for screen readers and Google). Without it a generic description is used.
- * featured: true to put it in the "favourite frames" strip near the top of the page.
+ * featured: true to put it in the "favourite frames" strip near the top of the page,
+ *   or a number to also fix its place there (4 = fourth). The rest fill the other places in order.
  * hidden: true to keep it out of the portfolio without deleting the file.
  * Entries for photos that no longer exist are ignored.
  */
 export const photoDetails = {
-  'wedding/wedding-01': { alt: 'Bride in a red lehenga smiling at the groom during the ceremony', featured: true },
+  'wedding/wedding-01': { alt: 'Bride in a red lehenga smiling at the groom during the ceremony', featured: 4 },
   'wedding/wedding-02': { alt: 'Couple feeding each other cake on a gold and white stage' },
   'wedding/wedding-03': { alt: 'Bride and groom face to face under warm red studio light' },
   'wedding/wedding-04': { alt: 'Groom in a white sherwani and turban with the bride in a garden' },
@@ -110,6 +111,7 @@ export function buildPortfolio(media = manifest) {
         image: key,
         alt: photoDetails[key]?.alt ?? `${labelOf[id]} photo ${i + 1} by Himanshu Photography 25`,
         featured: Boolean(photoDetails[key]?.featured),
+        featuredAt: Number.isInteger(photoDetails[key]?.featured) ? photoDetails[key].featured : undefined,
       })),
   )
 

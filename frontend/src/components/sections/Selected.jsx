@@ -18,6 +18,15 @@ function useMedia(query) {
   return match
 }
 
+// Featured photos in page order, then any with a fixed place (featuredAt, 1-based) moved into it.
+function stripOrder(items, max) {
+  const featured = items.filter((i) => i.featured)
+  const placed = featured.filter((i) => Number.isInteger(i.featuredAt)).sort((a, b) => a.featuredAt - b.featuredAt)
+  const out = featured.filter((i) => !placed.includes(i))
+  for (const item of placed) out.splice(Math.min(Math.max(item.featuredAt - 1, 0), out.length), 0, item)
+  return out.slice(0, max)
+}
+
 function Frame({ item, label, index }) {
   // Alternate heights so the strip has a rhythm rather than a row of equal boxes.
   const tall = index % 3 !== 1
@@ -51,7 +60,7 @@ export default function Selected() {
   const desktop = useMedia('(min-width: 1024px)')
   const pinned = desktop && !reduce
 
-  const featured = useMemo(() => items.filter((i) => i.featured).slice(0, 10), [items])
+  const featured = useMemo(() => stripOrder(items, 10), [items])
   const labelOf = (id) => categories.find((c) => c.id === id)?.label ?? id
 
   const sectionRef = useRef(null)
