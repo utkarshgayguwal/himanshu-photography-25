@@ -25,8 +25,9 @@ Tick items with `[x]` as they're done. Paths are relative to the project root.
 
 ## Photos and videos
 
-- [ ] Replace the three reels whose frames are stored sideways (`Video-19854`, `Video-95963`, `Video-97895`)
-  with vertical versions. Drop them in `frontend/reels/`, delete the old files, run `npm run media`.
+- [x] Replace the three sideways reels with vertical versions.
+- [ ] To add or swap reels later: put the raw video in `frontend/reels/` (not `public/media/reels/`),
+  remove the old raw file from `frontend/reels/`, then run `npm run media`.
 - [ ] Give new reels titles in `frontend/src/data/reels.js` → `reelDetails` (optional).
 - [ ] Replace the drone photo with a larger one (1200px+) of your own drone, or of an aerial shot.
   The current one (`frontend/images/drone/drone.webp`, 600×600) looks like a manufacturer photo.
