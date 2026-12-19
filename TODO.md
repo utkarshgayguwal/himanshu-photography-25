@@ -47,8 +47,8 @@ Tick items with `[x]` as they're done. Paths are relative to the project root.
 
 ## Design ideas (after launch)
 
-- [ ] Try a serif for the hero name only, to match the thin serif titles on his Instagram.
-  Candidates: Cormorant Garamond (weight 500–600) or Italiana (fine at that size, too thin for small text).
+- [x] Try a serif for the hero name only, to match the thin serif titles on his Instagram.
+  Done with Cormorant Garamond 500 (`@fontsource/cormorant-garamond`). Italiana is the alternative to compare.
   Keep Familjen Grotesk everywhere else. Self-host the font like `frontend/src/styles/font.css`
   and add a fallback (`Georgia, serif`). Note: neither font covers Devanagari.
   Comparison image: `~/Downloads/himanshu-site-comparison/font-comparison.jpg`
