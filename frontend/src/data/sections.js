@@ -44,6 +44,8 @@ export const sections = {
     heading: 'Tell us your date',
     intro: 'Fill this in and it opens WhatsApp with your message ready to send. Or just call.',
     submit: 'Send on WhatsApp',
-    success: 'WhatsApp should have opened with your message. If it didn’t, call or message us on the number below.',
+    success: 'WhatsApp should have opened with your message. If it didn’t, open it again or give us a call.',
+    // Contact details and map beside the form. true to show them again.
+    showDetails: false,
   },
 }
