@@ -9,6 +9,21 @@ import WhatsAppIcon from '../ui/WhatsAppIcon'
 
 const EASE = [0.16, 1, 0.3, 1]
 
+function Rating({ summary, href, className = '' }) {
+  return (
+    <a href={href} target="_blank" rel="noreferrer" className={`items-center gap-2 hover:text-bone ${className}`}>
+      <span className="flex text-zari" aria-hidden="true">
+        {Array.from({ length: 5 }).map((_, i) => (
+          <Star key={i} className="size-4 fill-current" strokeWidth={0} />
+        ))}
+      </span>
+      <span>
+        <span className="font-[600] text-bone">{summary.rating.toFixed(1)}</span> from {summary.count} Google reviews
+      </span>
+    </a>
+  )
+}
+
 function Name({ text, vertical, reduce }) {
   return (
     <span
@@ -51,9 +66,9 @@ export default function Hero() {
       {/* warm light spill from the photo into the dark margin */}
       <div aria-hidden="true" className="pointer-events-none absolute -right-[20%] top-[10%] -z-10 h-[70%] w-[70%] rounded-full bg-sindoor/15 blur-[120px]" />
 
-      <div className="container-x grid gap-x-[clamp(1rem,2.2vw,2.5rem)] gap-y-6 pb-6 lg:min-h-[calc(100svh-7rem)] lg:grid-cols-[auto_minmax(0,0.95fr)_minmax(0,1.25fr)] lg:grid-rows-[1fr_auto] lg:pb-8">
+      <div className="container-x grid gap-x-[clamp(1rem,2.2vw,2.5rem)] gap-y-6 pb-6 md:grid-cols-2 lg:min-h-[calc(100svh-7rem)] lg:grid-cols-[auto_minmax(0,0.95fr)_minmax(0,1.25fr)] lg:grid-rows-[1fr_auto] lg:pb-8">
         {/* Name: across the top on phones and tablets, up the door frame on laptops */}
-        <h1 className="relative leading-none lg:row-span-1 lg:self-end">
+        <h1 className="relative leading-none md:col-span-full lg:col-span-1 lg:row-span-1 lg:self-end">
           <span className="sr-only">{business.name}: {business.tagline}</span>
           <motion.span style={{ y: textY }} className="block lg:hidden">
             <span className="block text-[clamp(3.4rem,19vw,10rem)] font-[440] tracking-[-0.055em] leading-[0.82] text-bone">
@@ -65,8 +80,18 @@ export default function Hero() {
           </span>
         </h1>
 
+        {/* His strongest proof, kept on the first screen of phones and tablets */}
+        <motion.div
+          className="order-1 -mt-2 text-[0.98rem] text-bone-2 md:col-span-full lg:hidden"
+          initial={reduce ? false : { opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.9, delay: 0.8, ease: EASE }}
+        >
+          <Rating summary={summary} href={business.links.googleReviews} className="inline-flex" />
+        </motion.div>
+
         {/* Context and action */}
-        <motion.div style={{ y: textY }} className="order-3 flex flex-col justify-end gap-5 sm:gap-7 lg:order-none lg:pb-[6svh]">
+        <motion.div style={{ y: textY }} className="order-3 flex flex-col justify-end gap-5 sm:gap-7 md:order-2 md:pb-2 lg:order-none lg:pb-[6svh]">
           <motion.p
             className="max-w-[30ch] text-[clamp(1.35rem,2.4vw,2.35rem)] font-[440] leading-[1.12] tracking-[-0.02em] text-bone"
             initial={reduce ? false : { opacity: 0, y: 24 }}
@@ -108,14 +133,14 @@ export default function Hero() {
 
         {/* The doorway */}
         <motion.div
-          className="relative order-2 overflow-hidden lg:order-none lg:row-span-2 lg:min-h-[30rem] lg:self-stretch"
+          className="relative order-2 overflow-hidden md:order-3 lg:order-none lg:row-span-2 lg:min-h-[30rem] lg:self-stretch"
           initial={reduce ? false : { clipPath: 'inset(100% 0% 0% 0%)' }}
           animate={{ clipPath: 'inset(0% 0% 0% 0%)' }}
           transition={{ duration: 1.5, delay: 0.1, ease: [0.76, 0, 0.24, 1] }}
         >
           <motion.div
             style={{ y: imageY, scale: imageScale }}
-            className="h-[min(46svh,112vw)] min-h-[17rem] sm:h-[min(62svh,90vw)] lg:absolute lg:inset-0 lg:h-auto lg:min-h-0"
+            className="h-[min(46svh,112vw)] min-h-[17rem] sm:h-[min(62svh,90vw)] md:h-[min(58svh,40rem)] lg:absolute lg:inset-0 lg:h-auto lg:min-h-0"
             initial={reduce ? false : { scale: 1.25 }}
             animate={{ scale: 1 }}
             transition={{ duration: 2.2, delay: 0.1, ease: EASE }}
@@ -123,7 +148,7 @@ export default function Hero() {
             <Picture
               image={business.heroImage}
               alt={business.heroImageAlt ?? ''}
-              sizes="(min-width: 1024px) 50vw, 100vw"
+              sizes="(min-width: 768px) 50vw, 100vw"
               fill
               priority
               position="50% 30%"
@@ -138,16 +163,7 @@ export default function Hero() {
           animate={{ opacity: 1 }}
           transition={{ duration: 1, delay: 1.35 }}
         >
-          <a href={business.links.googleReviews} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 hover:text-bone">
-            <span className="flex text-zari" aria-hidden="true">
-              {Array.from({ length: 5 }).map((_, i) => (
-                <Star key={i} className="size-4 fill-current" strokeWidth={0} />
-              ))}
-            </span>
-            <span>
-              <span className="font-[600] text-bone">{summary.rating.toFixed(1)}</span> from {summary.count} Google reviews
-            </span>
-          </a>
+          <Rating summary={summary} href={business.links.googleReviews} className="hidden lg:inline-flex" />
           <a href={telUrl(business.contact.phone)} className="link-underline hover:text-bone">
             {business.contact.phoneDisplay}
           </a>
