@@ -74,7 +74,7 @@ export default function Contact() {
     { icon: WhatsAppIcon, label: 'WhatsApp', value: contact.phoneDisplay, href: whatsappUrl(contact.whatsapp), external: true },
     { icon: Mail, label: 'Email', value: contact.email, href: mailUrl(contact.email, 'Shoot enquiry') },
     { icon: InstagramIcon, label: 'Instagram', value: links.instagramHandle, href: links.instagram, external: true },
-    { icon: MapPin, label: 'Studio', value: `${address.line1}, ${address.line2}, ${address.district} ${address.pin}`, href: links.googleMaps, external: true },
+    { icon: MapPin, label: 'Based in', value: `${address.line1}, ${address.line2}, ${address.district} ${address.pin}`, href: links.googleMaps, external: true },
     { icon: Clock, label: 'Availability', value: contact.hours },
   ]
 

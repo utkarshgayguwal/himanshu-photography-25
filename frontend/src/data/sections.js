@@ -3,8 +3,8 @@
 
 export const sections = {
   hero: {
-    headline: 'Wedding, pre-wedding and portrait photography in Gadchandur, Chandrapur.',
-    subline: 'Candid photos, cinematic films and reels, and now drone coverage.',
+    headline: 'Wedding, pre-wedding and portrait photography across Chandrapur district and beyond.',
+    subline: 'Based in Gadchandur. Candid photos, cinematic films and reels, and now drone coverage.',
     primaryAction: 'Book a shoot',
     secondaryAction: 'See the work',
   },
@@ -19,7 +19,7 @@ export const sections = {
   },
   work: {
     heading: 'The work',
-    intro: 'Weddings, pre-weddings, bridal studio sessions, haldi and mehendi, portraits and baby shoots. Tap any photo to see it full size.',
+    intro: 'Weddings, pre-weddings, bridal portraits, haldi and mehendi, portraits and baby shoots. Tap any photo to see it full size.',
     showMore: 'Show more photos',
   },
   films: {

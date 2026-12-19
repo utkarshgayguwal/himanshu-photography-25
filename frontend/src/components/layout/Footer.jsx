@@ -59,7 +59,7 @@ export default function Footer() {
         </div>
 
         <div>
-          <p className="mb-4 text-mute">Studio</p>
+          <p className="mb-4 text-mute">Based in</p>
           <address className="not-italic text-bone">
             <a href={links.googleMaps} target="_blank" rel="noreferrer" className="hover:underline hover:underline-offset-4">
               {address.line1}

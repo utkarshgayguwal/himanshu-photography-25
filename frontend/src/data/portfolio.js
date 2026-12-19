@@ -58,7 +58,7 @@ export const photoDetails = {
   'bridal/bridal-02': { alt: 'Bride in a maroon lehenga standing in front of a glowing arched window' },
   'bridal/bridal-03': { alt: 'Woman in a green Paithani saree holding a garland against a red backdrop' },
   'bridal/bridal-04': { alt: 'Bride lifting a red veil under a single spotlight', featured: true },
-  'bridal/bridal-05': { alt: 'Bride in a pink lehenga in a dark studio' },
+  'bridal/bridal-05': { alt: 'Bride in a pink lehenga on a dark indoor set' },
   'bridal/bridal-06': { alt: 'Woman in a navy nauvari saree in front of dark curtains' },
   'bridal/bridal-07': { alt: 'Bride in yellow at her haldi with red colour falling around her', featured: true },
   'bridal/bridal-08': { alt: 'Bride in a pink lehenga standing in a red arched doorway', featured: true },

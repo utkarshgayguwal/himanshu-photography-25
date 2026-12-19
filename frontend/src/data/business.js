@@ -6,9 +6,9 @@ export const business = {
   shortName: 'Himanshu',
   owner: 'Himanshu Gayguwal',
   role: 'Photographer & filmmaker',
-  tagline: 'Wedding, pre-wedding and portrait photography in Gadchandur',
+  tagline: 'Wedding, pre-wedding and portrait photographer based in Gadchandur, Chandrapur',
   intro:
-    'Candid weddings, pre-wedding shoots, bridal portraits, baby shoots, cinematic reels and drone coverage — from our studio in Gadchandur, Chandrapur.',
+    'Candid weddings, pre-wedding shoots, bridal portraits, baby shoots, cinematic reels and drone coverage. Based in Gadchandur, shooting across Chandrapur district and beyond.',
 
   contact: {
     phone: '+919096137494',

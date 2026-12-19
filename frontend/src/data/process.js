@@ -10,7 +10,7 @@ export const processSteps = [
   {
     id: 'plan',
     title: 'Get a quote and a plan',
-    text: 'You get a quote for your date and location. For pre-wedding shoots we also plan the spots, outfits and timing together.',
+    text: 'We talk through the details, then send a quote for your date and place, including travel. For pre-wedding shoots we also plan the spots, outfits and timing together.',
     icon: 'CalendarCheck',
   },
   {

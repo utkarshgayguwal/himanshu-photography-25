@@ -28,7 +28,7 @@ export const faqs = [
     id: 'location',
     question: 'Where are you based? Do you travel?',
     answer:
-      'Our studio is on Thutra Road in Gadchandur, Chandrapur district. For shoots in other towns or cities, mention the location when you enquire and we’ll include travel in the quote.',
+      'Himanshu is based in Gadchandur and shoots across Chandrapur district and further away, including Nagpur. Share your date, venue and what you need: we talk it through, work out travel, and confirm the booking once everything is agreed.',
   },
   {
     id: 'albums',
