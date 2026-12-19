@@ -7,7 +7,8 @@ import Picture from '../ui/Picture'
 import Reveal from '../ui/Reveal'
 import SplitWords from '../ui/SplitWords'
 
-const PAGE = 12
+// Photos per "Show more" step: whole rows, at least 8 (4 rows of 2 on phones, 3 rows on wider screens).
+const pageSize = (cols) => Math.max(8, cols * 3)
 
 function useColumns() {
   const get = () => (window.innerWidth >= 1280 ? 4 : window.innerWidth >= 768 ? 3 : 2)
@@ -26,12 +27,14 @@ export default function Portfolio() {
   const reduce = useReducedMotion()
   const cols = useColumns()
   const [filter, setFilter] = useState('all')
-  const [visible, setVisible] = useState(PAGE)
+  const [pages, setPages] = useState(1)
   const [viewing, setViewing] = useState(null)
 
   const tabs = useMemo(() => [{ id: 'all', label: 'All' }, ...categories], [categories])
   const labelOf = (id) => categories.find((c) => c.id === id)?.label ?? id
   const filtered = useMemo(() => (filter === 'all' ? items : items.filter((i) => i.category === filter)), [items, filter])
+  const page = pageSize(cols)
+  const visible = pages * page
   const shown = filtered.slice(0, visible)
 
   // Masonry by distributing items across columns in order (keeps reading order left to right).
@@ -43,7 +46,7 @@ export default function Portfolio() {
 
   const choose = (id) => {
     setFilter(id)
-    setVisible(PAGE)
+    setPages(1)
   }
 
   return (
@@ -108,7 +111,7 @@ export default function Portfolio() {
                     initial={reduce ? false : { opacity: 0, y: 40, scale: 0.97 }}
                     animate={{ opacity: 1, y: 0, scale: 1 }}
                     exit={reduce ? { opacity: 0 } : { opacity: 0, scale: 0.95 }}
-                    transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: reduce ? 0 : (index % PAGE) * 0.03 }}
+                    transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: reduce ? 0 : (index % page) * 0.03 }}
                   >
                     <Picture
                       image={item.image}
@@ -129,7 +132,7 @@ export default function Portfolio() {
 
         {visible < filtered.length && (
           <div className="mt-12 flex justify-center">
-            <button type="button" onClick={() => setVisible((v) => v + PAGE)} className="btn btn-ghost text-bone">
+            <button type="button" onClick={() => setPages((n) => n + 1)} className="btn btn-ghost text-bone">
               {copy.showMore}
               <span className="text-bone-2 tabular-nums">({filtered.length - visible})</span>
             </button>
