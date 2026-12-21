@@ -45,7 +45,6 @@ export const services = [
     icon: 'Plane',
     image: 'drone/drone',
     visible: true,
-    isNew: true,
   },
   {
     id: 'bridal',
