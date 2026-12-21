@@ -80,11 +80,12 @@ export default function Hero() {
   return (
     <section ref={ref} id="top" className="grain relative isolate overflow-hidden bg-ink pt-20 sm:pt-24 lg:pt-28">
       {/* warm light spill from the photo into the dark margin */}
-      <div aria-hidden="true" className="glow pointer-events-none absolute -right-[20%] top-[10%] -z-10 h-[70%] w-[70%] rounded-full bg-sindoor/15 blur-[120px]" />
+      <div aria-hidden="true" className="glow pointer-events-none absolute -right-[20%] top-[10%] -z-10 h-[70%] w-[70%]" />
 
       <div className="container-x grid gap-x-[clamp(1rem,2.2vw,2.5rem)] gap-y-6 pb-6 md:grid-cols-2 lg:min-h-[calc(100svh-7rem)] lg:grid-cols-[auto_minmax(0,0.95fr)_minmax(0,1.25fr)] lg:grid-rows-[1fr_auto] lg:pb-8">
-        {/* Name: across the top on phones and tablets, up the door frame on laptops */}
-        <h1 className="relative leading-none md:col-span-full lg:col-span-1 lg:row-span-1 lg:self-end">
+        {/* Name: across the top on phones and tablets, up the door frame on laptops.
+            The h1 is vertical too, or Safari gives its column no width and the headline slides under the name. */}
+        <h1 className="relative leading-none md:col-span-full lg:col-span-1 lg:row-span-1 lg:self-end lg:[writing-mode:vertical-rl]">
           <span className="sr-only">{business.name}: {business.tagline}</span>
           <motion.span style={{ y: textY }} className="block lg:hidden">
             <span className="block font-display text-[clamp(3.8rem,21vw,11rem)] font-medium tracking-[-0.02em] leading-[0.85] text-bone">

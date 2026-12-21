@@ -247,11 +247,8 @@
   }
 }
 
-/* Large blurs are heavy on phones and can stop Safari painting the text near them, so there a glow is a plain gradient. */
-@media (max-width: 767px) {
-  .glow {
-    filter: none;
-    background: radial-gradient(closest-side, color-mix(in srgb, var(--color-sindoor) 14%, transparent), transparent);
-    transform: scale(1.6);
-  }
+/* Soft light behind a section. A gradient, not a blur filter: large blurs can stop Safari painting the text near them. */
+.glow {
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--color-sindoor) 14%, transparent), transparent);
+  transform: scale(1.6);
 }
