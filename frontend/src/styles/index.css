@@ -33,7 +33,12 @@
     color-scheme: dark;
     -webkit-text-size-adjust: 100%;
     -webkit-tap-highlight-color: transparent;
+    /* Keeps focused fields and links clear of the fixed header. */
     scroll-padding-top: 5rem;
+  }
+  /* Sections have their own top space for the header, so they stop flush with the top of the screen. */
+  main > section[id] {
+    scroll-margin-top: -5rem;
   }
   html.lenis,
   html.lenis body {
@@ -105,7 +110,8 @@
   }
 
   .section-y {
-    padding-block: clamp(4.5rem, 11vw, 10rem);
+    /* Top space also clears the fixed header (4rem on phones, 5rem above) when a nav link lands here. */
+    padding-block: clamp(6rem, 13vw, 10rem) clamp(4.5rem, 11vw, 10rem);
   }
 
   .display-xl {

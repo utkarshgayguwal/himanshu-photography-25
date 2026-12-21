@@ -28,9 +28,9 @@ export function SmoothScroll({ children }) {
   const scrollTo = useCallback((target) => {
     const el = typeof target === 'string' ? document.querySelector(target) : target
     if (!el) return
-    const offset = -64
-    if (lenisRef.current) lenisRef.current.scrollTo(el, { offset })
-    else window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY + offset, behavior: 'smooth' })
+    // Where it stops is set in CSS (scroll-padding / scroll-margin), which Lenis and the browser both follow.
+    if (lenisRef.current) lenisRef.current.scrollTo(el)
+    else el.scrollIntoView({ block: 'start' })
     if (el instanceof HTMLElement) {
       el.setAttribute('tabindex', '-1')
       el.focus({ preventScroll: true })
