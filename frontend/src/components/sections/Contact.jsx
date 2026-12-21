@@ -80,7 +80,7 @@ export default function Contact() {
 
   return (
     <section id="contact" data-hide-floating aria-labelledby="contact-title" className="section-y relative overflow-hidden bg-ink">
-      <div aria-hidden="true" className="pointer-events-none absolute -bottom-1/3 -left-1/4 h-[60%] w-[60%] rounded-full bg-sindoor/12 blur-[140px]" />
+      <div aria-hidden="true" className="glow pointer-events-none absolute -bottom-1/3 -left-1/4 h-[60%] w-[60%] rounded-full bg-sindoor/12 blur-[140px]" />
       {/* Heading on the left, form on the right (stacked on phones and tablets) */}
       <div className="container-x relative grid gap-12 sm:gap-14 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:items-center lg:gap-[clamp(3rem,6vw,7rem)]">
         <div>

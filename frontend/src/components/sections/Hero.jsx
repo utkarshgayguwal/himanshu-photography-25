@@ -11,26 +11,16 @@ import WhatsAppIcon from '../ui/WhatsAppIcon'
 
 const EASE = [0.16, 1, 0.3, 1]
 
-// Opening animation, in seconds. Phones get a short one: everything is readable almost at once.
+// Opening animation, in seconds. On phones the text is simply there from the start, so only the photo has a phone timing.
 const TIMING = {
-  phone: {
-    letters: { duration: 0.6, delay: 0, stagger: 0.02 },
-    rating: { duration: 0.4, delay: 0.05 },
-    headline: { duration: 0.4, delay: 0.08 },
-    subline: { duration: 0.4, delay: 0.12 },
-    actions: { duration: 0.4, delay: 0.16 },
-    sill: { duration: 0.4, delay: 0.2 },
-    photo: { duration: 0.9, delay: 0 },
-  },
-  wide: {
-    letters: { duration: 1.1, delay: 0.35, stagger: 0.045 },
-    rating: { duration: 0.9, delay: 0.8 },
-    headline: { duration: 1, delay: 0.9 },
-    subline: { duration: 1, delay: 1.02 },
-    actions: { duration: 1, delay: 1.14 },
-    sill: { duration: 1, delay: 1.35 },
-    photo: { duration: 2.2, delay: 0.1 },
-  },
+  letters: { duration: 1.1, delay: 0.35, stagger: 0.045 },
+  rating: { duration: 0.9, delay: 0.8 },
+  headline: { duration: 1, delay: 0.9 },
+  subline: { duration: 1, delay: 1.02 },
+  actions: { duration: 1, delay: 1.14 },
+  sill: { duration: 1, delay: 1.35 },
+  photo: { duration: 2.2, delay: 0.1 },
+  photoOnPhone: { duration: 0.9, delay: 0 },
 }
 
 function Rating({ summary, href, className = '' }) {
@@ -48,7 +38,7 @@ function Rating({ summary, href, className = '' }) {
   )
 }
 
-function Name({ text, vertical, reduce, timing }) {
+function Name({ text, vertical, still }) {
   return (
     <span
       aria-hidden="true"
@@ -59,9 +49,9 @@ function Name({ text, vertical, reduce, timing }) {
         <span key={i} className="inline-block overflow-hidden">
           <motion.span
             className="inline-block"
-            initial={reduce ? false : vertical ? { x: '110%' } : { y: '110%' }}
+            initial={still ? false : vertical ? { x: '110%' } : { y: '110%' }}
             animate={vertical ? { x: '0%' } : { y: '0%' }}
-            transition={{ duration: timing.duration, delay: timing.delay + i * timing.stagger, ease: EASE }}
+            transition={{ duration: TIMING.letters.duration, delay: TIMING.letters.delay + i * TIMING.letters.stagger, ease: EASE }}
           >
             {ch}
           </motion.span>
@@ -78,7 +68,7 @@ export default function Hero() {
   const { scrollTo } = useSmoothScroll()
   const reduce = useReducedMotion()
   const phone = useMedia('(max-width: 767px)')
-  const time = phone ? TIMING.phone : TIMING.wide
+  const still = reduce || phone
   const ref = useRef(null)
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end start'] })
   const imageY = useTransform(scrollYProgress, [0, 1], ['0%', reduce ? '0%' : '14%'])
@@ -90,7 +80,7 @@ export default function Hero() {
   return (
     <section ref={ref} id="top" className="grain relative isolate overflow-hidden bg-ink pt-20 sm:pt-24 lg:pt-28">
       {/* warm light spill from the photo into the dark margin */}
-      <div aria-hidden="true" className="pointer-events-none absolute -right-[20%] top-[10%] -z-10 h-[70%] w-[70%] rounded-full bg-sindoor/15 blur-[120px]" />
+      <div aria-hidden="true" className="glow pointer-events-none absolute -right-[20%] top-[10%] -z-10 h-[70%] w-[70%] rounded-full bg-sindoor/15 blur-[120px]" />
 
       <div className="container-x grid gap-x-[clamp(1rem,2.2vw,2.5rem)] gap-y-6 pb-6 md:grid-cols-2 lg:min-h-[calc(100svh-7rem)] lg:grid-cols-[auto_minmax(0,0.95fr)_minmax(0,1.25fr)] lg:grid-rows-[1fr_auto] lg:pb-8">
         {/* Name: across the top on phones and tablets, up the door frame on laptops */}
@@ -98,20 +88,20 @@ export default function Hero() {
           <span className="sr-only">{business.name}: {business.tagline}</span>
           <motion.span style={{ y: textY }} className="block lg:hidden">
             <span className="block font-display text-[clamp(3.8rem,21vw,11rem)] font-medium tracking-[-0.02em] leading-[0.85] text-bone">
-              <Name text={business.shortName} reduce={reduce} timing={time.letters} />
+              <Name text={business.shortName} still={still} />
             </span>
           </motion.span>
           <span className="hidden font-display text-[clamp(4.8rem,min(9.6vw,13.5svh),12rem)] font-medium leading-[0.8] tracking-[-0.015em] text-bone lg:block">
-            <Name text={business.shortName} vertical reduce={reduce} timing={time.letters} />
+            <Name text={business.shortName} vertical still={still} />
           </span>
         </h1>
 
         {/* His strongest proof, kept on the first screen of phones and tablets */}
         <motion.div
           className="order-1 -mt-2 text-[0.98rem] text-bone-2 md:col-span-full lg:hidden"
-          initial={reduce ? false : { opacity: 0, y: 12 }}
+          initial={still ? false : { opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ ...time.rating, ease: EASE }}
+          transition={{ ...TIMING.rating, ease: EASE }}
         >
           <Rating summary={summary} href={business.links.googleReviews} className="inline-flex" />
         </motion.div>
@@ -120,25 +110,25 @@ export default function Hero() {
         <motion.div style={{ y: textY }} className="order-3 flex flex-col justify-end gap-5 sm:gap-7 md:order-2 md:pb-2 lg:order-none lg:pb-[6svh]">
           <motion.p
             className="max-w-[30ch] text-[clamp(1.35rem,2.4vw,2.35rem)] font-[440] leading-[1.12] tracking-[-0.02em] text-bone"
-            initial={reduce ? false : { opacity: 0, y: 24 }}
+            initial={still ? false : { opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ ...time.headline, ease: EASE }}
+            transition={{ ...TIMING.headline, ease: EASE }}
           >
             {copy.headline}
           </motion.p>
           <motion.p
             className="max-w-[38ch] text-bone-2"
-            initial={reduce ? false : { opacity: 0, y: 24 }}
+            initial={still ? false : { opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ ...time.subline, ease: EASE }}
+            transition={{ ...TIMING.subline, ease: EASE }}
           >
             {copy.subline}
           </motion.p>
           <motion.div
             className="flex flex-wrap items-center gap-3"
-            initial={reduce ? false : { opacity: 0, y: 24 }}
+            initial={still ? false : { opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ ...time.actions, ease: EASE }}
+            transition={{ ...TIMING.actions, ease: EASE }}
           >
             <a href={enquiry} target="_blank" rel="noreferrer" className="btn">
               <WhatsAppIcon className="size-[1.15rem]" />
@@ -160,7 +150,7 @@ export default function Hero() {
         {/* The doorway. On phones it is there from the start (blurred, then sharp) instead of wiping open. */}
         <motion.div
           className="relative order-2 overflow-hidden md:order-3 lg:order-none lg:row-span-2 lg:min-h-[30rem] lg:self-stretch"
-          initial={reduce || phone ? false : { clipPath: 'inset(100% 0% 0% 0%)' }}
+          initial={still ? false : { clipPath: 'inset(100% 0% 0% 0%)' }}
           animate={{ clipPath: 'inset(0% 0% 0% 0%)' }}
           transition={{ duration: 1.5, delay: 0.1, ease: [0.76, 0, 0.24, 1] }}
         >
@@ -169,7 +159,7 @@ export default function Hero() {
             className="h-[min(46svh,112vw)] min-h-[17rem] sm:h-[min(62svh,90vw)] md:h-[min(58svh,40rem)] lg:absolute lg:inset-0 lg:h-auto lg:min-h-0"
             initial={reduce ? false : { scale: phone ? 1.08 : 1.25 }}
             animate={{ scale: 1 }}
-            transition={{ ...time.photo, ease: EASE }}
+            transition={{ ...(phone ? TIMING.photoOnPhone : TIMING.photo), ease: EASE }}
           >
             <Picture
               image={business.heroImage}
@@ -185,9 +175,9 @@ export default function Hero() {
         {/* The sill: name of the place at one end, the way in at the other */}
         <motion.div
           className="order-4 col-span-full flex flex-wrap items-center justify-between gap-x-8 gap-y-3 border-t border-bone/12 pt-4 text-[0.98rem] text-bone-2 lg:order-none lg:col-span-2"
-          initial={reduce ? false : { opacity: 0 }}
+          initial={still ? false : { opacity: 0 }}
           animate={{ opacity: 1 }}
-          transition={time.sill}
+          transition={TIMING.sill}
         >
           <Rating summary={summary} href={business.links.googleReviews} className="hidden lg:inline-flex" />
           <a href={telUrl(business.contact.phone)} className="link-underline hover:text-bone">

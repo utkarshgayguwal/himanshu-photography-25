@@ -79,7 +79,7 @@ export default function Selected() {
 
   const heading = (
     <div className="container-x flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
-      <SplitWords id="selected-title" text={copy.heading} className="display-md max-w-[16ch] text-bone" />
+      <SplitWords instantOnPhones id="selected-title" text={copy.heading} className="display-md max-w-[16ch] text-bone" />
       <p className="max-w-[40ch] text-bone-2">
         {copy.intro}{' '}
         <a
