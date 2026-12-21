@@ -1,5 +1,7 @@
+# Photos and reels keep their name when replaced, so browsers check again after a day.
 /media/*
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 
+# Built files get a new name whenever they change, so they can be kept for a year.
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
