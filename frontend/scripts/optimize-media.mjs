@@ -13,7 +13,7 @@
 //   public/media/reels/<name>.mp4                        full video, compressed, with sound
 //   public/media/reels/<name>-preview.mp4                8-second muted loop for autoplay
 //   public/media/reels/<name>-poster.webp                still frame shown before playback
-//   public/og-image.jpg                                  link preview, cropped from business.heroImage
+//   public/og-image.jpg                                  link preview, cropped from business.shareImage
 //   src/data/generated/media-manifest.json               what exists, sizes, shapes, blur placeholders
 //
 // Photos are turned upright from their camera (EXIF) orientation. A photo that is stored sideways
@@ -184,16 +184,30 @@ async function processReels() {
 }
 
 async function processShareImage() {
-  // Link preview for WhatsApp/Facebook, from whichever photo is set as the hero in the data.
-  const { business } = await import(pathToFileURL(join(root, 'src', 'data', 'business.js')).href)
-  const entry = manifest.images[business.heroImage]
-  if (!entry) return console.warn(`! heroImage "${business.heroImage}" not found, og-image.jpg not updated`)
-  const src = join(OUT, 'images', `${business.heroImage}-${entry.widths.at(-1)}.webp`)
+  // Link preview for WhatsApp/Facebook, from the photo chosen in the data (the hero photo if none is).
+  const dataFile = join(root, 'src', 'data', 'business.js')
+  const { business } = await import(pathToFileURL(dataFile).href)
+  const key = business.shareImage ?? business.heroImage
+  const entry = manifest.images[key]
+  if (!entry) return console.warn(`! share image "${key}" not found, og-image.jpg not updated`)
+  const src = join(OUT, 'images', `${key}-${entry.widths.at(-1)}.webp`)
   const og = join(root, 'public', 'og-image.jpg')
-  if (isStale(src, og)) {
-    await sharp(src).resize(1200, 630, { fit: 'cover', position: 'attention' }).jpeg({ quality: 80 }).toFile(og)
-    console.log('extra  og-image.jpg')
-  }
+  if (!isStale(src, og) && !isStale(dataFile, og)) return
+
+  const [W, H] = [1200, 630]
+  let image = sharp(src)
+  if (typeof business.shareFocus === 'number') {
+    const { data, info } = await image.resize(W, H, { fit: 'outside' }).toBuffer({ resolveWithObject: true })
+    const focus = Math.min(1, Math.max(0, business.shareFocus))
+    image = sharp(data).extract({
+      left: Math.round((info.width - W) / 2),
+      top: Math.round((info.height - H) * focus),
+      width: W,
+      height: H,
+    })
+  } else image = image.resize(W, H, { fit: 'cover', position: 'attention' })
+  await image.jpeg({ quality: 82 }).toFile(og)
+  console.log(`extra  og-image.jpg  from ${key}`)
 }
 
 // Delete outputs whose source photo or video was removed or renamed.

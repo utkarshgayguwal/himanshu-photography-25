@@ -48,6 +48,10 @@ export const business = {
   heroImageAlt: 'Bride in a pink lehenga standing in a red arched doorway',
   founderImage: 'about/about-03',
   founderImageAlt: 'Himanshu Gayguwal holding a camera on a gimbal',
+  // Photo on the card WhatsApp and Facebook show for a shared link. Run `npm run media` after changing it.
+  // The card is wide, so tall photos are cropped: shareFocus picks which part is kept, 0 = top, 1 = bottom.
+  shareImage: 'about/about-03',
+  shareFocus: 0.55,
 
   about: {
     heading: 'The person behind the camera',
