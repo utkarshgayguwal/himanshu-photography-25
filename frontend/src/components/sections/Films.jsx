@@ -3,6 +3,7 @@ import { ArrowLeft, ArrowRight, Play, X } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { useContent } from '../../context/ContentProvider'
 import { formatDuration, getReel } from '../../lib/media'
+import { useNear } from '../../lib/useNear'
 import { useSmoothScroll } from '../layout/SmoothScroll'
 import Reveal from '../ui/Reveal'
 import SplitWords from '../ui/SplitWords'
@@ -10,7 +11,7 @@ import SplitWords from '../ui/SplitWords'
 const saveData = () => typeof navigator !== 'undefined' && navigator.connection?.saveData
 
 /** Card that plays a short muted loop while it is on screen. */
-function FilmCard({ reel, onOpen }) {
+function FilmCard({ reel, near, onOpen }) {
   const media = getReel(reel.video)
   const videoRef = useRef(null)
   const reduce = useReducedMotion()
@@ -38,15 +39,20 @@ function FilmCard({ reel, onOpen }) {
         type="button"
         onClick={() => onOpen(reel)}
         className="group relative block h-[min(72svh,36rem)] overflow-hidden bg-ink-3 text-left sm:h-[min(68svh,34rem)] lg:h-[min(72svh,40rem)]"
-        style={{ aspectRatio: `${media.width} / ${media.height}` }}
+        style={{
+          aspectRatio: `${media.width} / ${media.height}`,
+          backgroundImage: media.blur ? `url(${media.blur})` : undefined,
+          backgroundSize: 'cover',
+        }}
         aria-label={`Play ${reel.title}${media.duration ? `, ${formatDuration(media.duration)}` : ''}`}
       >
-        <img
-          src={media.poster}
-          alt=""
-          loading="lazy"
-          className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-700 ${hasPlayed ? 'opacity-0' : 'opacity-100'}`}
-        />
+        {near && (
+          <img
+            src={media.poster}
+            alt=""
+            className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-700 ${hasPlayed ? 'opacity-0' : 'opacity-100'}`}
+          />
+        )}
         <video
           ref={videoRef}
           src={media.preview}
@@ -54,7 +60,7 @@ function FilmCard({ reel, onOpen }) {
           loop
           playsInline
           preload="none"
-          poster={media.poster}
+          poster={near ? media.poster : undefined}
           className="absolute inset-0 h-full w-full object-cover transition-transform duration-[1.2s] ease-[cubic-bezier(.16,1,.3,1)] group-hover:scale-[1.04]"
         />
         <span className="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/5 to-ink/20" />
@@ -147,6 +153,8 @@ export default function Films() {
   const copy = useContent('sections').films
   const [playing, setPlaying] = useState(null)
   const trackRef = useRef(null)
+  // Watched for the whole row, so covers further along it are ready before anyone swipes to them.
+  const near = useNear(trackRef)
 
   const nudge = (dir) => {
     const track = trackRef.current
@@ -183,7 +191,7 @@ export default function Films() {
         className="no-scrollbar mt-12 flex snap-x snap-mandatory gap-3 overflow-x-auto scroll-px-[clamp(1.15rem,4vw,4.5rem)] px-[clamp(1.15rem,4vw,4.5rem)] sm:gap-5 2xl:justify-center"
       >
         {reels.map((reel) => (
-          <FilmCard key={reel.id} reel={reel} onOpen={setPlaying} />
+          <FilmCard key={reel.id} reel={reel} near={near} onOpen={setPlaying} />
         ))}
       </div>
       </Reveal>

@@ -1,22 +1,12 @@
 import { motion, useReducedMotion, useScroll, useTransform } from 'motion/react'
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { useContent } from '../../context/ContentProvider'
+import { useMedia } from '../../lib/useMedia'
 import { useSmoothScroll } from '../layout/SmoothScroll'
 import Picture from '../ui/Picture'
 import SplitWords from '../ui/SplitWords'
 
 const useIsoLayoutEffect = typeof window === 'undefined' ? useEffect : useLayoutEffect
-
-function useMedia(query) {
-  const [match, setMatch] = useState(() => typeof window !== 'undefined' && window.matchMedia(query).matches)
-  useEffect(() => {
-    const mq = window.matchMedia(query)
-    const on = () => setMatch(mq.matches)
-    mq.addEventListener('change', on)
-    return () => mq.removeEventListener('change', on)
-  }, [query])
-  return match
-}
 
 // Featured photos in page order, then any with a fixed place (featuredAt, 1-based) moved into it.
 function stripOrder(items, max) {

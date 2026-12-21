@@ -1,9 +1,11 @@
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import { getImage } from '../../lib/media'
+import { useNear } from '../../lib/useNear'
 
 /**
  * Responsive photo with a blurred placeholder that fades out when the real image loads.
  * `sizes` tells the browser how wide the image is drawn, so phones download small files.
+ * Photos start loading a little before they scroll into view; `priority` loads one immediately.
  * `fill` makes it cover its parent (parent needs a size); otherwise the photo keeps its own ratio.
  */
 export default function Picture({
@@ -20,10 +22,13 @@ export default function Picture({
 }) {
   const data = getImage(image)
   const [loaded, setLoaded] = useState(false)
+  const boxRef = useRef(null)
+  const near = useNear(boxRef)
   if (!data) return null
 
   return (
     <div
+      ref={boxRef}
       className={`relative overflow-hidden ${fill ? 'h-full w-full' : ''} ${className}`}
       style={{
         aspectRatio: fill ? undefined : `${data.width} / ${data.height}`,
@@ -41,7 +46,7 @@ export default function Picture({
         width={data.width}
         height={data.height}
         alt={alt}
-        loading={priority ? 'eager' : 'lazy'}
+        loading={priority || near ? 'eager' : 'lazy'}
         fetchPriority={priority ? 'high' : 'auto'}
         decoding="async"
         draggable="false"
@@ -50,7 +55,7 @@ export default function Picture({
           if (el?.complete && el.naturalWidth) setLoaded(true)
         }}
         style={{ objectPosition: position }}
-        className={`h-full w-full object-cover transition-opacity duration-700 ${loaded ? 'opacity-100' : 'opacity-0'} ${imgClassName}`}
+        className={`h-full w-full object-cover transition-opacity ${priority ? 'duration-700 max-md:duration-300' : 'duration-700'} ${loaded ? 'opacity-100' : 'opacity-0'} ${imgClassName}`}
       />
     </div>
   )
