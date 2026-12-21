@@ -3,9 +3,13 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   // Must match the project name in the Cloudflare dashboard.
   "name": "himanshu-photography-25",
+  "main": "worker/index.js",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./dist",
-    "not_found_handling": "404-page"
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    // Only reels go through the script, so pages and photos don't use up the free daily requests.
+    "run_worker_first": ["/media/reels/*.mp4"]
   }
 }

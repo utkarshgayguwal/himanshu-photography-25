@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs'
 import { defineConfig, loadEnv } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
@@ -40,10 +40,24 @@ function preloadHero(mediaBase) {
   }
 }
 
+/** Writes down the size of every reel for worker/index.js, which needs it to serve videos in pieces. */
+function reelSizes() {
+  return {
+    name: 'reel-sizes',
+    apply: 'build',
+    closeBundle() {
+      const dir = new URL('./public/media/reels/', import.meta.url)
+      const files = existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith('.mp4')) : []
+      const sizes = Object.fromEntries(files.map((f) => [`/media/reels/${f}`, statSync(new URL(f, dir)).size]))
+      writeFileSync(new URL('./worker/reel-sizes.json', import.meta.url), JSON.stringify(sizes, null, 2) + '\n')
+    },
+  }
+}
+
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd())
   return {
-    plugins: [react(), tailwindcss(), preloadHero((env.VITE_MEDIA_BASE_URL || '/media').replace(/\/$/, ''))],
+    plugins: [react(), tailwindcss(), preloadHero((env.VITE_MEDIA_BASE_URL || '/media').replace(/\/$/, '')), reelSizes()],
     server: { host: true },
   }
 })

@@ -1,5 +1,6 @@
 node_modules
 dist
+worker/reel-sizes.json
 .env
 .env.local
 .env.*.local
